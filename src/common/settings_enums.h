@@ -137,6 +137,7 @@ ENUM(RendererBackend, OpenGL_GLSL, Vulkan, Null, OpenGL_GLASM, OpenGL_SPIRV);
 ENUM(GpuAccuracy, Low, High);
 ENUM(DmaAccuracy, Default, Unsafe, Safe);
 ENUM(GpuFenceBehavior, Default, Immediate, Balanced, Accurate);
+ENUM(FramesAhead, Auto, Off, On);
 ENUM(NativeComputeWriteMark, Auto, Full);
 #ifdef HAS_HYPERVISOR
 ENUM(CpuBackend, Dynarmic, Nce, Hypervisor);
