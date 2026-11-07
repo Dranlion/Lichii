@@ -3199,6 +3199,15 @@ void TextureCacheRuntime::TickFrame() {
         pending_byte_addressed_shadows.pop_front();
     }
     static constexpr u32 MAX_UNUSED_SCRATCH_FRAMES = 60;
+#ifdef __ANDROID__
+    // A phone keeps less: a large decode image (a 6144x6144 ASTC texture decodes into ~200 MiB)
+    // is rarely reused, so free it (Hokkaido b181701b).
+    static constexpr u64 MaxKeptTranscodeBytes = u64{32} << 20;
+    static constexpr u64 MaxFreeTranscodes = u64{64} << 20;
+#else
+    static constexpr u64 MaxKeptTranscodeBytes = ~u64{0};
+    static constexpr u64 MaxFreeTranscodes = MaxFreeTranscodeBytes;
+#endif
     const auto decode_bytes = [](const PendingTranscode& t) {
         u64 bytes{};
         for (u32 level = 0; level < t.levels; ++level) {
@@ -3213,7 +3222,7 @@ void TextureCacheRuntime::TickFrame() {
     while (!pending_transcodes.empty() && scheduler.IsFree(pending_transcodes.front().tick)) {
         PendingTranscode& done = pending_transcodes.front();
         const u64 bytes = decode_bytes(done);
-        if (free_bytes + bytes <= MaxFreeTranscodeBytes) {
+        if (bytes <= MaxKeptTranscodeBytes && free_bytes + bytes <= MaxFreeTranscodes) {
             done.unused_frames = 0;
             free_bytes += bytes;
             free_transcodes.push_back(std::move(done));
@@ -5601,7 +5610,13 @@ void TextureCacheRuntime::TranscodeAstcToBcn(
         decode_layer_bytes +=
             u64{(std::max)(width >> level, 1U)} * (std::max)(height >> level, 1U) * 4;
     }
-    while (batch > 1 && decode_layer_bytes * batch > MaxFreeTranscodeBytes) {
+#ifdef __ANDROID__
+    // A phone decodes at most 64 MiB of layers at once (Hokkaido b181701b).
+    constexpr u64 MaxDecodeBatchBytes = u64{64} << 20;
+#else
+    constexpr u64 MaxDecodeBatchBytes = MaxFreeTranscodeBytes;
+#endif
+    while (batch > 1 && decode_layer_bytes * batch > MaxDecodeBatchBytes) {
         batch = Common::DivCeil(batch, 2U);
     }
     const u32 pool_batch = batch;

@@ -36,8 +36,12 @@ struct NupDecompressCache;
 class NupContainer {
 public:
     static constexpr std::array<u8, 4> HeaderMagic{'N', 'U', 'P', 0x01};
-    /// Memory budget for decoded zstd members.
+    /// Memory budget for decoded zstd members. A phone has no RAM to spare (Hokkaido b181701b).
+#ifdef __ANDROID__
+    static constexpr std::size_t DefaultCacheCap = 128 * 1024 * 1024;
+#else
     static constexpr std::size_t DefaultCacheCap = 512 * 1024 * 1024;
+#endif
 
     enum class PackageKind : u8 {
         Base = 0,
