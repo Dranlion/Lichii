@@ -203,6 +203,25 @@ StagingBufferRef StagingBufferPool::GetStagingBuffer(size_t size, MemoryUsage us
     if (const std::optional<StagingBufferRef> ref = TryGetReservedBuffer(size, usage, deferred)) {
         return *ref;
     }
+    // Ocarina of Time loads a scene's textures in one frame: its uploads pooled ~400 MiB of
+    // staging before any frame could free them, pushing a 12 GB phone's app over its memory.
+    // Past the cap, wait for the submitted work (no submit: see ReleaseMemory) and reuse or free
+    // what the GPU is done with (Hokkaido 5497a8fe). Download buffers are kept: the copy-back
+    // reuses them fence after fence.
+    static constexpr u64 MaxPooledBytes = u64{256} << 20;
+    if (usage != MemoryUsage::Download && !deferred && CachedBytes(usage) + size > MaxPooledBytes) {
+        scheduler.Wait(scheduler.CurrentTick() - 1);
+        if (const std::optional<StagingBufferRef> ref =
+                TryGetReservedBuffer(size, usage, deferred)) {
+            return *ref;
+        }
+        for (StagingBuffers& staging : GetCache(usage)) {
+            std::erase_if(staging.entries,
+                          [this](const StagingBuffer& entry) { return IsFree(entry.tick); });
+            staging.delete_index = 0;
+            staging.iterate_index = 0;
+        }
+    }
     return CreateStagingBuffer(size, usage, deferred);
 }
 
