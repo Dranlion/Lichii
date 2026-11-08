@@ -477,6 +477,22 @@ VKAPI_ATTR void VKAPI_CALL TimedFreeMemory(VkDevice device, VkDeviceMemory memor
     const SiteScope site{Site::MemoryFree};
     g_vma_free_memory(device, memory, allocator);
 }
+#ifdef __ANDROID__
+// A /proc/meminfo field ("MemTotal", "MemAvailable") in bytes, 0 when it can't be read.
+u64 SystemMemoryInfo(std::string_view field) {
+    std::ifstream meminfo{"/proc/meminfo"};
+    std::string name;
+    u64 kib{};
+    std::string rest;
+    while (meminfo >> name >> kib) {
+        std::getline(meminfo, rest);
+        if (name.size() == field.size() + 1 && name.starts_with(field) && name.back() == ':') {
+            return kib << 10;
+        }
+    }
+    return 0;
+}
+#endif
 
 } // Anonymous namespace
 
@@ -2488,6 +2504,16 @@ u64 Device::GetDeviceMemoryBudget() const {
         // gives it (4 GiB, 6 GiB with aggressive VRAM use).
         result = (std::min)(result, device_access_memory);
     }
+#ifdef __ANDROID__
+    // The GPU shares the phone's RAM, and a driver's budget need not follow what is left of it:
+    // at most what the GPU uses now plus what Android can still hand out, less a reserve
+    // (Hokkaido ba105a40).
+    if (const u64 available = SystemMemoryInfo("MemAvailable"); available != 0) {
+        constexpr u64 Reserve = 768_MiB;
+        result = (std::min)(result, GetDeviceMemoryUsage() + available -
+                                        (std::min)(available, Reserve));
+    }
+#endif
     return result;
 }
 
@@ -2559,6 +2585,11 @@ void Device::CollectPhysicalMemoryInfo() {
             heap_size = limit(heap_size);
             local_memory += heap_size;
         }
+        LOG_INFO(Render_Vulkan, "Memory heap {}: {} MiB{}, budget {} MiB, in use {} MiB", element,
+                 mem_properties.memoryHeaps[element].size >> 20,
+                 is_heap_local ? " device-local" : "",
+                 extensions.memory_budget ? budget.heapBudget[element] >> 20 : 0,
+                 extensions.memory_budget ? budget.heapUsage[element] >> 20 : 0);
         if (extensions.memory_budget) {
             device_initial_usage += budget.heapUsage[element];
             device_access_memory += is_heap_local ? limit(budget.heapBudget[element])
@@ -2593,6 +2624,16 @@ void Device::CollectPhysicalMemoryInfo() {
             device_access_memory = std::min<u64>(device_access_memory, normal_memory + scaler_memory);
         }
     }
+#ifdef __ANDROID__
+    // Whatever heap sizes the driver reports, the game, Android and the GPU share the phone's
+    // RAM: give the GPU at most a third of it.
+    if (const u64 total = SystemMemoryInfo("MemTotal"); total != 0) {
+        LOG_INFO(Render_Vulkan, "RAM: {} MiB, {} MiB available; GPU type {}", total >> 20,
+                 SystemMemoryInfo("MemAvailable") >> 20,
+                 static_cast<u32>(properties.properties.deviceType));
+        device_access_memory = (std::min)(device_access_memory, total / 3);
+    }
+#endif
 }
 
 void Device::CollectToolingInfo() {
