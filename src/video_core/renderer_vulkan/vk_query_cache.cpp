@@ -3,6 +3,7 @@
 
 // SPDX-License-Identifier: GPL-3.0-or-later
 
+#include <atomic>
 #include <chrono>
 #include <cstddef>
 #include <limits>
@@ -119,12 +120,26 @@ public:
             }
             if (passed_at &&
                 std::chrono::steady_clock::now() - *passed_at > std::chrono::seconds{1}) {
-                LOG_CRITICAL(Render_Vulkan,
-                             "Occlusion queries {}..{} of bank {} are unavailable 1 s after the "
-                             "GPU passed tick {}: their submission was dropped",
-                             start, start + size, index, written_tick);
-                query_result = VK_ERROR_DEVICE_LOST;
-                break;
+                // Some mobile drivers (Xclipse RADV, Adreno) never make a few of these available.
+                // Read the ones that are and take the others as 0 instead of losing the device.
+                std::vector<u64> pairs(size * 2);
+                dev.GetQueryResults(*query_pool, static_cast<u32>(start), static_cast<u32>(size),
+                                    sizeof(u64) * pairs.size(), pairs.data(), sizeof(u64) * 2,
+                                    VK_QUERY_RESULT_64_BIT | VK_QUERY_RESULT_WITH_AVAILABILITY_BIT);
+                size_t missing = 0;
+                for (size_t i = 0; i < size; ++i) {
+                    const bool available = pairs[i * 2 + 1] != 0;
+                    host_results[start + i] = available ? pairs[i * 2] : 0;
+                    missing += available ? 0 : 1;
+                }
+                static std::atomic<u32> logged{};
+                if (logged.fetch_add(1, std::memory_order_relaxed) < 16) {
+                    LOG_ERROR(Render_Vulkan,
+                              "Occlusion queries {}..{} of bank {}: {} unavailable 1 s after the GPU "
+                              "passed tick {}, read as 0",
+                              start, start + size, index, missing, written_tick);
+                }
+                return;
             }
             std::this_thread::yield();
             query_result = read();
