@@ -685,6 +685,15 @@ AppLoader_DeconstructedRomDirectory::LoadResult AppLoader_DeconstructedRomDirect
     // Define an nce patch context for each potential module.
     PatchCollection patch_ctx{fastmem_base != 0};
 
+    // The layout pass must see the code as patched: NCE rewrites the SVCs, MRS reads and PAC
+    // instructions it finds here, so a patch adding one (Dark's Dynamic FPS for Ocarina of Time
+    // reads CNTPCT_EL0) would otherwise run it raw and die of SIGILL (Hokkaido 0279cc4a).
+    std::optional<FileSys::PatchManager> pm;
+    if (!exact_modules) {
+        pm.emplace(metadata.GetTitleID(), system.GetFileSystemController(),
+                   system.GetContentProvider());
+    }
+
     // Use the NSO module loader to figure out the code layout
     for (size_t i = 0; i < StaticModules.size(); i++) {
         const auto& module = StaticModules[i];
@@ -695,7 +704,7 @@ AppLoader_DeconstructedRomDirectory::LoadResult AppLoader_DeconstructedRomDirect
 
         const bool should_pass_arguments = !exact_modules && std::strcmp(module, "rtld") == 0;
         const auto tentative_next_load_addr = AppLoader_NSO::LoadModule(
-            process, system, *module_file, code_size, should_pass_arguments, false, {},
+            process, system, *module_file, code_size, should_pass_arguments, false, pm,
             patch_ctx.GetPatchers(), patch_ctx.GetLastIndex());
         if (!tentative_next_load_addr) {
             return {ResultStatus::ErrorLoadingNSO, {}};
@@ -721,11 +730,6 @@ AppLoader_DeconstructedRomDirectory::LoadResult AppLoader_DeconstructedRomDirect
     modules.clear();
     const VAddr base_address{GetInteger(process.GetEntryPoint())};
     VAddr next_load_addr{base_address};
-    std::optional<FileSys::PatchManager> pm;
-    if (!exact_modules) {
-        pm.emplace(metadata.GetTitleID(), system.GetFileSystemController(),
-                   system.GetContentProvider());
-    }
     for (size_t i = 0; i < StaticModules.size(); i++) {
         const auto& module = StaticModules[i];
         const FileSys::VirtualFile module_file{get_module(i)};
