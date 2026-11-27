@@ -1,0 +1,800 @@
+
+> Task :app:expandMainlineReleaseArtProfileWildcards
+Build cache key for task ':app:expandMainlineReleaseArtProfileWildcards' is 016986b719e3eda4de777b6998904db0
+Task ':app:expandMainlineReleaseArtProfileWildcards' is not up-to-date because:
+  No history is available.
+Stored cache entry for task ':app:expandMainlineReleaseArtProfileWildcards' with cache key 016986b719e3eda4de777b6998904db0
+
+> Task :app:mergeMainlineReleaseJavaResource
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/1aff2518c769ca6ac782d0d4b51d31a0/transformed/viewbinding-8.9.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/780c401ecef5c2935137ee4a719be486/transformed/navigation-common-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/c631cdb269ffdae9aee19a54d71e1121/transformed/navigation-runtime-ktx-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/d9ef220c8dfe2e0e68007b26d4b41e73/transformed/navigation-runtime-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/88c18d254d03a0515ea2b756bdcc09ab/transformed/navigation-fragment-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/4ba65752fc111f8a5e062351e38de5a5/transformed/navigation-fragment-ktx-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/69374b5be7e4df34d33166468c5b3bb6/transformed/navigation-ui-ktx-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/35461194000675ded104bc61f4265b52/transformed/navigation-ui-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/77d7753e149baf5b46da3c892314da72/transformed/material-1.12.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/a84346ba804b875409a548489f82c9c5/transformed/constraintlayout-2.2.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/764f17cf1e25f64d9475feaac412a083/transformed/coil-2.2.2 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/6ab9a0c23b956a38cd41384d4d267921/transformed/coil-base-2.2.2 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/1046581a0f0552a6c46ba760c504123d/transformed/appcompat-resources-1.7.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/90ea4a99c37057825dd5beb5c269b3f7/transformed/preference-ktx-1.2.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/c70a4db4cc8be5f52c686057a9a3f29c/transformed/preference-1.2.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/ad2a56d8ff9f3c59249f7c4df3c90802/transformed/appcompat-1.7.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/6c110433197df26cded1f19123b2619d/transformed/viewpager2-1.1.0-beta02 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/5c38e7ec5f8e0569e88de2b77f037e41/transformed/recyclerview-1.4.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/89e2ff0b92e11b4840a2630082c2848f/transformed/fragment-1.8.6 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/1d15818437b83f96a97ff552c87d59d9/transformed/fragment-ktx-1.8.6 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/24b1731c65759de759a6984b30f09375/transformed/slidingpanelayout-1.2.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/eac5dcb2685f0892d887bdf7e47031c3/transformed/window-1.3.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/ba06814d6732997b96cb6a4b62b93c4f/transformed/swiperefreshlayout-1.1.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/62ebd3cb0a559315e24e2fcac52ef770/transformed/ui-text-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/42e3fd08eddb2b9d0ca969905a35611d/transformed/ui-geometry-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/52a403d1be61fa33e8ca9b11bf15fba9/transformed/ui-util-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/3f6fca2d4346893fa5ce8c6f07feea10/transformed/ui-unit-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/c28d4df00fa58c2ed37e974d8113554a/transformed/ui-graphics-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/6662cc10176d9013e927f530f2a9261d/transformed/emoji2-views-helper-1.3.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/ed745af858616bd2cef0da089cf0aa86/transformed/drawerlayout-1.1.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/defb127800e2607e90aed4d9c2408ea1/transformed/emoji2-1.3.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/fe94e38167442d72dac2de697aa19c45/transformed/coordinatorlayout-1.1.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/ac93a05d38c8bf5bcf7426b1df015ed6/transformed/transition-1.5.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/7785da420bf20da33e0aecbadfd85843/transformed/dynamicanimation-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/f87770d73a5a54d370a94feb8eaed940/transformed/vectordrawable-1.1.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/cd6f047f5e0f4e26cbb9d86836ec0f47/transformed/vectordrawable-animated-1.1.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/053955f3effbcd8da39b7bbeb3d2d774/transformed/graphics-path-1.0.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/73a8b8cc2688a3b53e224b1b7187d9de/transformed/activity-ktx-1.8.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/3da9936b98f7ee61844f48ca028e976e/transformed/activity-1.8.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/c43e04811d420d801ea114bce9f62b7f/transformed/legacy-support-core-utils-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/e431e9b8d41c4a54afa1dbcb82656493/transformed/loader-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/2e634b3e0778e0bf27445812b5242d2f/transformed/viewpager-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/24e079b40f513689bd534a5111abc6ea/transformed/customview-1.1.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/ea1b65be84e6f829ded3772872736579/transformed/core-1.15.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/2f52f334fbc1ed9fd4ffd9252cdd6fb2/transformed/savedstate-ktx-1.2.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/8182cf6df0ff4ffdd6ea662ddbce73c7/transformed/customview-poolingcontainer-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/c9603f309fdf9dcfe090cca9d3aeca56/transformed/savedstate-1.2.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/b4ff98d11052a138e6e0aa4e93c6acb5/transformed/lifecycle-runtime-ktx-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/b7e7d25d5e4777272a18dbe8f1da9b4e/transformed/lifecycle-livedata-2.8.7 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/fc3e2500d2c4d2b63b899374134736bf/transformed/lifecycle-runtime-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/9a5f1b84321cbbd29786273c062dff10/transformed/lifecycle-viewmodel-2.8.7 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/f507d38708d030f5a155aae3c813074b/transformed/lifecycle-viewmodel-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/66a7ff03e3a7aabae7fd35ece7ea2229/transformed/lifecycle-livedata-core-2.8.7 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/95a5b429a6ecb153eff4becbdeb5c7e7/transformed/lifecycle-process-2.8.7 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/34ae54e3e2a7dd71925650c28f9c630a/transformed/lifecycle-livedata-core-ktx-2.8.7 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/171670253cf8ce2932a1be4ece62138d/transformed/lifecycle-viewmodel-ktx-2.8.7 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/631e40cd5e31fedb84583acebcec395c/transformed/core-ktx-1.15.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/7236498e2ce5a8e58cde7c8bcf9b7764/transformed/lifecycle-viewmodel-savedstate-2.8.7 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/7b58873cda269cf06c3b784d9c6b76fd/transformed/core-splashscreen-1.0.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/533e646f38947356f6ed82a86dff5c59/transformed/core-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/1f63d523cc8868fc42fdf5c66fdea5d9/transformed/documentfile-1.0.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/2b1ca12b78252941b8f07945fdee9e85/transformed/cursoradapter-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/7ad12a3301acf0b8f06880a254f19abc/transformed/profileinstaller-1.4.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/db37005d46b7af788797572ea3298a62/transformed/cardview-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/dce5a51aa0311c8e317f512f147d0832/transformed/interpolator-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/9fbdd8dd3e322bffc4ca273e26096311/transformed/versionedparcelable-1.1.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/cb5bc93396a4986c15dece814b253952/transformed/startup-runtime-1.1.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/73153e430159597d0df3d1655448a53b/transformed/tracing-1.2.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/1e0b817fb37a16e61fb0d2e41b59005f/transformed/exifinterface-1.3.3 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/97af21257791f7dd8d919beebdd916cd/transformed/runtime-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/6b95a996e45a55e51a347849b3279c3c/transformed/runtime-saveable-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/66e5c6e83f3c8a1555f7f61850151e47/transformed/core-runtime-2.2.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/95c1ae39fde314c5d24192190c430446/transformed/localbroadcastmanager-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/789f36b28dbf4eab85043b8663431182/transformed/print-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/f2156cb381ff5bf1e2bd22374a0aee01/transformed/annotation-experimental-1.4.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/efa8084a7fce103665999954ed64e38e/transformed/navigation-common-ktx-2.8.9 because:
+  Caching not enabled.
+Caching disabled for task ':app:mergeMainlineReleaseJavaResource' because:
+  Caching has been disabled for the task
+Task ':app:mergeMainlineReleaseJavaResource' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':app:mergeMainlineReleaseJavaResource'.
+
+> Task :app:generateMainlineReleaseLintVitalReportModel
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/1aff2518c769ca6ac782d0d4b51d31a0/transformed/viewbinding-8.9.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/90ea4a99c37057825dd5beb5c269b3f7/transformed/preference-ktx-1.2.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/efa8084a7fce103665999954ed64e38e/transformed/navigation-common-ktx-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/d9ef220c8dfe2e0e68007b26d4b41e73/transformed/navigation-runtime-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/88c18d254d03a0515ea2b756bdcc09ab/transformed/navigation-fragment-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/c631cdb269ffdae9aee19a54d71e1121/transformed/navigation-runtime-ktx-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/4ba65752fc111f8a5e062351e38de5a5/transformed/navigation-fragment-ktx-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/69374b5be7e4df34d33166468c5b3bb6/transformed/navigation-ui-ktx-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/77d7753e149baf5b46da3c892314da72/transformed/material-1.12.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/35461194000675ded104bc61f4265b52/transformed/navigation-ui-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/1046581a0f0552a6c46ba760c504123d/transformed/appcompat-resources-1.7.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/c70a4db4cc8be5f52c686057a9a3f29c/transformed/preference-1.2.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/ad2a56d8ff9f3c59249f7c4df3c90802/transformed/appcompat-1.7.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/6c110433197df26cded1f19123b2619d/transformed/viewpager2-1.1.0-beta02 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/89e2ff0b92e11b4840a2630082c2848f/transformed/fragment-1.8.6 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/1d15818437b83f96a97ff552c87d59d9/transformed/fragment-ktx-1.8.6 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/3da9936b98f7ee61844f48ca028e976e/transformed/activity-1.8.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/73a8b8cc2688a3b53e224b1b7187d9de/transformed/activity-ktx-1.8.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/5c38e7ec5f8e0569e88de2b77f037e41/transformed/recyclerview-1.4.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/ba06814d6732997b96cb6a4b62b93c4f/transformed/swiperefreshlayout-1.1.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/ed745af858616bd2cef0da089cf0aa86/transformed/drawerlayout-1.1.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/2e634b3e0778e0bf27445812b5242d2f/transformed/viewpager-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/fe94e38167442d72dac2de697aa19c45/transformed/coordinatorlayout-1.1.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/24b1731c65759de759a6984b30f09375/transformed/slidingpanelayout-1.2.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/24e079b40f513689bd534a5111abc6ea/transformed/customview-1.1.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/7785da420bf20da33e0aecbadfd85843/transformed/dynamicanimation-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/ac93a05d38c8bf5bcf7426b1df015ed6/transformed/transition-1.5.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/cd6f047f5e0f4e26cbb9d86836ec0f47/transformed/vectordrawable-animated-1.1.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/f87770d73a5a54d370a94feb8eaed940/transformed/vectordrawable-1.1.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/c43e04811d420d801ea114bce9f62b7f/transformed/legacy-support-core-utils-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/e431e9b8d41c4a54afa1dbcb82656493/transformed/loader-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/ea1b65be84e6f829ded3772872736579/transformed/core-1.15.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/764f17cf1e25f64d9475feaac412a083/transformed/coil-2.2.2 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/6ab9a0c23b956a38cd41384d4d267921/transformed/coil-base-2.2.2 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/b4ff98d11052a138e6e0aa4e93c6acb5/transformed/lifecycle-runtime-ktx-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/9a5f1b84321cbbd29786273c062dff10/transformed/lifecycle-viewmodel-2.8.7 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/b7e7d25d5e4777272a18dbe8f1da9b4e/transformed/lifecycle-livedata-2.8.7 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/f507d38708d030f5a155aae3c813074b/transformed/lifecycle-viewmodel-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/66a7ff03e3a7aabae7fd35ece7ea2229/transformed/lifecycle-livedata-core-2.8.7 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/fc3e2500d2c4d2b63b899374134736bf/transformed/lifecycle-runtime-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/34ae54e3e2a7dd71925650c28f9c630a/transformed/lifecycle-livedata-core-ktx-2.8.7 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/171670253cf8ce2932a1be4ece62138d/transformed/lifecycle-viewmodel-ktx-2.8.7 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/7236498e2ce5a8e58cde7c8bcf9b7764/transformed/lifecycle-viewmodel-savedstate-2.8.7 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/7b58873cda269cf06c3b784d9c6b76fd/transformed/core-splashscreen-1.0.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/631e40cd5e31fedb84583acebcec395c/transformed/core-ktx-1.15.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/eac5dcb2685f0892d887bdf7e47031c3/transformed/window-1.3.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/c9603f309fdf9dcfe090cca9d3aeca56/transformed/savedstate-1.2.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/62ebd3cb0a559315e24e2fcac52ef770/transformed/ui-text-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/2f52f334fbc1ed9fd4ffd9252cdd6fb2/transformed/savedstate-ktx-1.2.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/3f6fca2d4346893fa5ce8c6f07feea10/transformed/ui-unit-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/42e3fd08eddb2b9d0ca969905a35611d/transformed/ui-geometry-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/c28d4df00fa58c2ed37e974d8113554a/transformed/ui-graphics-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/1f63d523cc8868fc42fdf5c66fdea5d9/transformed/documentfile-1.0.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/f2156cb381ff5bf1e2bd22374a0aee01/transformed/annotation-experimental-1.4.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/2b1ca12b78252941b8f07945fdee9e85/transformed/cursoradapter-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/dce5a51aa0311c8e317f512f147d0832/transformed/interpolator-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/db37005d46b7af788797572ea3298a62/transformed/cardview-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/9fbdd8dd3e322bffc4ca273e26096311/transformed/versionedparcelable-1.1.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/95c1ae39fde314c5d24192190c430446/transformed/localbroadcastmanager-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/789f36b28dbf4eab85043b8663431182/transformed/print-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/66e5c6e83f3c8a1555f7f61850151e47/transformed/core-runtime-2.2.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/a84346ba804b875409a548489f82c9c5/transformed/constraintlayout-2.2.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/780c401ecef5c2935137ee4a719be486/transformed/navigation-common-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/52a403d1be61fa33e8ca9b11bf15fba9/transformed/ui-util-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/6662cc10176d9013e927f530f2a9261d/transformed/emoji2-views-helper-1.3.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/053955f3effbcd8da39b7bbeb3d2d774/transformed/graphics-path-1.0.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/95a5b429a6ecb153eff4becbdeb5c7e7/transformed/lifecycle-process-2.8.7 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/533e646f38947356f6ed82a86dff5c59/transformed/core-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/8182cf6df0ff4ffdd6ea662ddbce73c7/transformed/customview-poolingcontainer-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/cb5bc93396a4986c15dece814b253952/transformed/startup-runtime-1.1.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/7ad12a3301acf0b8f06880a254f19abc/transformed/profileinstaller-1.4.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/defb127800e2607e90aed4d9c2408ea1/transformed/emoji2-1.3.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/73153e430159597d0df3d1655448a53b/transformed/tracing-1.2.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/1e0b817fb37a16e61fb0d2e41b59005f/transformed/exifinterface-1.3.3 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/97af21257791f7dd8d919beebdd916cd/transformed/runtime-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/6b95a996e45a55e51a347849b3279c3c/transformed/runtime-saveable-release because:
+  Caching not enabled.
+Caching disabled for task ':app:generateMainlineReleaseLintVitalReportModel' because:
+  Caching has been disabled for the task
+Task ':app:generateMainlineReleaseLintVitalReportModel' is not up-to-date because:
+  No history is available.
+Resolve mutations for :app:minifyMainlineReleaseWithR8 (Thread[Execution worker Thread 3,5,main]) started.
+:app:minifyMainlineReleaseWithR8 (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :app:lintVitalAnalyzeMainlineRelease (Thread[Execution worker,5,main]) started.
+:app:lintVitalAnalyzeMainlineRelease (Thread[Execution worker,5,main]) started.
+
+> Task :app:minifyMainlineReleaseWithR8
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/1aff2518c769ca6ac782d0d4b51d31a0/transformed/viewbinding-8.9.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/efa8084a7fce103665999954ed64e38e/transformed/navigation-common-ktx-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/780c401ecef5c2935137ee4a719be486/transformed/navigation-common-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/d9ef220c8dfe2e0e68007b26d4b41e73/transformed/navigation-runtime-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/c631cdb269ffdae9aee19a54d71e1121/transformed/navigation-runtime-ktx-2.8.9 because:
+  Caching not enabled.
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/780c401ecef5c2935137ee4a719be486/transformed/navigation-common-2.8.9/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/88c18d254d03a0515ea2b756bdcc09ab/transformed/navigation-fragment-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/4ba65752fc111f8a5e062351e38de5a5/transformed/navigation-fragment-ktx-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/69374b5be7e4df34d33166468c5b3bb6/transformed/navigation-ui-ktx-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/35461194000675ded104bc61f4265b52/transformed/navigation-ui-2.8.9 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/77d7753e149baf5b46da3c892314da72/transformed/material-1.12.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/a84346ba804b875409a548489f82c9c5/transformed/constraintlayout-2.2.1 because:
+  Caching not enabled.
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/35461194000675ded104bc61f4265b52/transformed/navigation-ui-2.8.9/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/764f17cf1e25f64d9475feaac412a083/transformed/coil-2.2.2 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/6ab9a0c23b956a38cd41384d4d267921/transformed/coil-base-2.2.2 because:
+  Caching not enabled.
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/77d7753e149baf5b46da3c892314da72/transformed/material-1.12.0/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/1046581a0f0552a6c46ba760c504123d/transformed/appcompat-resources-1.7.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/c70a4db4cc8be5f52c686057a9a3f29c/transformed/preference-1.2.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/90ea4a99c37057825dd5beb5c269b3f7/transformed/preference-ktx-1.2.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/ad2a56d8ff9f3c59249f7c4df3c90802/transformed/appcompat-1.7.0 because:
+  Caching not enabled.
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/c70a4db4cc8be5f52c686057a9a3f29c/transformed/preference-1.2.1/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/6c110433197df26cded1f19123b2619d/transformed/viewpager2-1.1.0-beta02 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/5c38e7ec5f8e0569e88de2b77f037e41/transformed/recyclerview-1.4.0 because:
+  Caching not enabled.
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/ad2a56d8ff9f3c59249f7c4df3c90802/transformed/appcompat-1.7.0/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/89e2ff0b92e11b4840a2630082c2848f/transformed/fragment-1.8.6 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/1d15818437b83f96a97ff552c87d59d9/transformed/fragment-ktx-1.8.6 because:
+  Caching not enabled.
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/5c38e7ec5f8e0569e88de2b77f037e41/transformed/recyclerview-1.4.0/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/24b1731c65759de759a6984b30f09375/transformed/slidingpanelayout-1.2.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/eac5dcb2685f0892d887bdf7e47031c3/transformed/window-1.3.0 because:
+  Caching not enabled.
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/89e2ff0b92e11b4840a2630082c2848f/transformed/fragment-1.8.6/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/ba06814d6732997b96cb6a4b62b93c4f/transformed/swiperefreshlayout-1.1.0 because:
+  Caching not enabled.
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/eac5dcb2685f0892d887bdf7e47031c3/transformed/window-1.3.0/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/42e3fd08eddb2b9d0ca969905a35611d/transformed/ui-geometry-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/52a403d1be61fa33e8ca9b11bf15fba9/transformed/ui-util-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/3f6fca2d4346893fa5ce8c6f07feea10/transformed/ui-unit-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/c28d4df00fa58c2ed37e974d8113554a/transformed/ui-graphics-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/62ebd3cb0a559315e24e2fcac52ef770/transformed/ui-text-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/6662cc10176d9013e927f530f2a9261d/transformed/emoji2-views-helper-1.3.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/ed745af858616bd2cef0da089cf0aa86/transformed/drawerlayout-1.1.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/defb127800e2607e90aed4d9c2408ea1/transformed/emoji2-1.3.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/fe94e38167442d72dac2de697aa19c45/transformed/coordinatorlayout-1.1.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/ac93a05d38c8bf5bcf7426b1df015ed6/transformed/transition-1.5.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/7785da420bf20da33e0aecbadfd85843/transformed/dynamicanimation-1.0.0 because:
+  Caching not enabled.
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/ac93a05d38c8bf5bcf7426b1df015ed6/transformed/transition-1.5.0/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/cd6f047f5e0f4e26cbb9d86836ec0f47/transformed/vectordrawable-animated-1.1.0 because:
+  Caching not enabled.
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/fe94e38167442d72dac2de697aa19c45/transformed/coordinatorlayout-1.1.0/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/f87770d73a5a54d370a94feb8eaed940/transformed/vectordrawable-1.1.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/053955f3effbcd8da39b7bbeb3d2d774/transformed/graphics-path-1.0.1 because:
+  Caching not enabled.
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/cd6f047f5e0f4e26cbb9d86836ec0f47/transformed/vectordrawable-animated-1.1.0/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/73a8b8cc2688a3b53e224b1b7187d9de/transformed/activity-ktx-1.8.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/3da9936b98f7ee61844f48ca028e976e/transformed/activity-1.8.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/c43e04811d420d801ea114bce9f62b7f/transformed/legacy-support-core-utils-1.0.0 because:
+  Caching not enabled.
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/053955f3effbcd8da39b7bbeb3d2d774/transformed/graphics-path-1.0.1/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/e431e9b8d41c4a54afa1dbcb82656493/transformed/loader-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/24e079b40f513689bd534a5111abc6ea/transformed/customview-1.1.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/2e634b3e0778e0bf27445812b5242d2f/transformed/viewpager-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/ea1b65be84e6f829ded3772872736579/transformed/core-1.15.0 because:
+  Caching not enabled.
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/ea1b65be84e6f829ded3772872736579/transformed/core-1.15.0/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/8182cf6df0ff4ffdd6ea662ddbce73c7/transformed/customview-poolingcontainer-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/2f52f334fbc1ed9fd4ffd9252cdd6fb2/transformed/savedstate-ktx-1.2.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/c9603f309fdf9dcfe090cca9d3aeca56/transformed/savedstate-1.2.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/b4ff98d11052a138e6e0aa4e93c6acb5/transformed/lifecycle-runtime-ktx-release because:
+  Caching not enabled.
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/c9603f309fdf9dcfe090cca9d3aeca56/transformed/savedstate-1.2.1/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/b7e7d25d5e4777272a18dbe8f1da9b4e/transformed/lifecycle-livedata-2.8.7 because:
+  Caching not enabled.
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-common-jvm/2.8.7/7174a594afb73a9ad9ac9074ce78b94af3cc52a7/lifecycle-common-jvm-2.8.7.jar is d0a24323a2c99be6d5d1f71269bee9f9
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/9a5f1b84321cbbd29786273c062dff10/transformed/lifecycle-viewmodel-2.8.7 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/fc3e2500d2c4d2b63b899374134736bf/transformed/lifecycle-runtime-release because:
+  Caching not enabled.
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-common-jvm/2.8.7/7174a594afb73a9ad9ac9074ce78b94af3cc52a7/lifecycle-common-jvm-2.8.7.jar with cache key d0a24323a2c99be6d5d1f71269bee9f9
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/f507d38708d030f5a155aae3c813074b/transformed/lifecycle-viewmodel-release because:
+  Caching not enabled.
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/fc3e2500d2c4d2b63b899374134736bf/transformed/lifecycle-runtime-release/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/66a7ff03e3a7aabae7fd35ece7ea2229/transformed/lifecycle-livedata-core-2.8.7 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/95a5b429a6ecb153eff4becbdeb5c7e7/transformed/lifecycle-process-2.8.7 because:
+  Caching not enabled.
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/f507d38708d030f5a155aae3c813074b/transformed/lifecycle-viewmodel-release/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/34ae54e3e2a7dd71925650c28f9c630a/transformed/lifecycle-livedata-core-ktx-2.8.7 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/171670253cf8ce2932a1be4ece62138d/transformed/lifecycle-viewmodel-ktx-2.8.7 because:
+  Caching not enabled.
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/95a5b429a6ecb153eff4becbdeb5c7e7/transformed/lifecycle-process-2.8.7/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/631e40cd5e31fedb84583acebcec395c/transformed/core-ktx-1.15.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/7b58873cda269cf06c3b784d9c6b76fd/transformed/core-splashscreen-1.0.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/7236498e2ce5a8e58cde7c8bcf9b7764/transformed/lifecycle-viewmodel-savedstate-2.8.7 because:
+  Caching not enabled.
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-parcelize-runtime/1.9.24/9c5abb5eeafea7e3b019c4976eb795a189a7351f/kotlin-parcelize-runtime-1.9.24.jar is 6329385c612f1e9cbdca38fe695ae4f5
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/533e646f38947356f6ed82a86dff5c59/transformed/core-1.0.0 because:
+  Caching not enabled.
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-parcelize-runtime/1.9.24/9c5abb5eeafea7e3b019c4976eb795a189a7351f/kotlin-parcelize-runtime-1.9.24.jar with cache key 6329385c612f1e9cbdca38fe695ae4f5
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/7236498e2ce5a8e58cde7c8bcf9b7764/transformed/lifecycle-viewmodel-savedstate-2.8.7/proguard.txt because:
+  Caching not enabled.
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/net.swiftzer.semver/semver-jvm/2.0.0/a0182f45f05972970cba8b98f3357ea8899ea06c/semver-jvm-2.0.0.jar is 953d02fef760a9599feeaabf0b221032
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/533e646f38947356f6ed82a86dff5c59/transformed/core-1.0.0/proguard.txt because:
+  Caching not enabled.
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-serialization-core-jvm/1.6.3/6b6c17d0312ba7192893adea9d52959941d0119b/kotlinx-serialization-core-jvm-1.6.3.jar is b6568741d91b7edb483caf5bb95f266c
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/net.swiftzer.semver/semver-jvm/2.0.0/a0182f45f05972970cba8b98f3357ea8899ea06c/semver-jvm-2.0.0.jar with cache key 953d02fef760a9599feeaabf0b221032
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-serialization-json-jvm/1.6.3/2241746853abf04073e3ab0dcd9e6729d363b313/kotlinx-serialization-json-jvm-1.6.3.jar is b89cba235aae6eaef8f33134fc3c28be
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-android-extensions-runtime/1.9.24/b4483dafc070677389cb853355d85d11bf6c8fe5/kotlin-android-extensions-runtime-1.9.24.jar is de7c9d990b268ec041074b5c1a6cc24f
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/1f63d523cc8868fc42fdf5c66fdea5d9/transformed/documentfile-1.0.1 because:
+  Caching not enabled.
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-android-extensions-runtime/1.9.24/b4483dafc070677389cb853355d85d11bf6c8fe5/kotlin-android-extensions-runtime-1.9.24.jar with cache key de7c9d990b268ec041074b5c1a6cc24f
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-serialization-json-jvm/1.6.3/2241746853abf04073e3ab0dcd9e6729d363b313/kotlinx-serialization-json-jvm-1.6.3.jar with cache key b89cba235aae6eaef8f33134fc3c28be
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/2b1ca12b78252941b8f07945fdee9e85/transformed/cursoradapter-1.0.0 because:
+  Caching not enabled.
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-serialization-core-jvm/1.6.3/6b6c17d0312ba7192893adea9d52959941d0119b/kotlinx-serialization-core-jvm-1.6.3.jar with cache key b6568741d91b7edb483caf5bb95f266c
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/androidx.resourceinspection/resourceinspection-annotation/1.0.1/8c21f8ff5d96d5d52c948707f7e4d6ca6773feef/resourceinspection-annotation-1.0.1.jar is 97882f54f8421b68e2d4b48675b7b608
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/7ad12a3301acf0b8f06880a254f19abc/transformed/profileinstaller-1.4.0 because:
+  Caching not enabled.
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/androidx.constraintlayout/constraintlayout-core/1.1.1/f7ab6170b99b9421bd4942846426ff820b552f7d/constraintlayout-core-1.1.1.jar is 7af492c11ed7300dfda818ece98fbaaf
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/2dcfba544517d536faff31e41506350f/transformed/rules because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/db37005d46b7af788797572ea3298a62/transformed/cardview-1.0.0 because:
+  Caching not enabled.
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/androidx.constraintlayout/constraintlayout-core/1.1.1/f7ab6170b99b9421bd4942846426ff820b552f7d/constraintlayout-core-1.1.1.jar with cache key 7af492c11ed7300dfda818ece98fbaaf
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/androidx.resourceinspection/resourceinspection-annotation/1.0.1/8c21f8ff5d96d5d52c948707f7e4d6ca6773feef/resourceinspection-annotation-1.0.1.jar with cache key 97882f54f8421b68e2d4b48675b7b608
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/dce5a51aa0311c8e317f512f147d0832/transformed/interpolator-1.0.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/cb5bc93396a4986c15dece814b253952/transformed/startup-runtime-1.1.1 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/73153e430159597d0df3d1655448a53b/transformed/tracing-1.2.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/9fbdd8dd3e322bffc4ca273e26096311/transformed/versionedparcelable-1.1.1 because:
+  Caching not enabled.
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/androidx.concurrent/concurrent-futures/1.1.0/50b7fb98350d5f42a4e49704b03278542293ba48/concurrent-futures-1.1.0.jar is 509e8a3dcf9e16273dd7e768288332c4
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/9fbdd8dd3e322bffc4ca273e26096311/transformed/versionedparcelable-1.1.1/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/1e0b817fb37a16e61fb0d2e41b59005f/transformed/exifinterface-1.3.3 because:
+  Caching not enabled.
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/androidx.concurrent/concurrent-futures/1.1.0/50b7fb98350d5f42a4e49704b03278542293ba48/concurrent-futures-1.1.0.jar with cache key 509e8a3dcf9e16273dd7e768288332c4
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/cb5bc93396a4986c15dece814b253952/transformed/startup-runtime-1.1.1/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/97af21257791f7dd8d919beebdd916cd/transformed/runtime-release because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/66e5c6e83f3c8a1555f7f61850151e47/transformed/core-runtime-2.2.0 because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/6b95a996e45a55e51a347849b3279c3c/transformed/runtime-saveable-release because:
+  Caching not enabled.
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/androidx.arch.core/core-common/2.2.0/5e1b8b81dfd5f52c56a8d53b18ca759c19a301f3/core-common-2.2.0.jar is 7e92697f3ad2b43f6916d25a7c7da553
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/androidx.arch.core/core-common/2.2.0/5e1b8b81dfd5f52c56a8d53b18ca759c19a301f3/core-common-2.2.0.jar with cache key 7e92697f3ad2b43f6916d25a7c7da553
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/97af21257791f7dd8d919beebdd916cd/transformed/runtime-release/proguard.txt because:
+  Caching not enabled.
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/95c1ae39fde314c5d24192190c430446/transformed/localbroadcastmanager-1.0.0 because:
+  Caching not enabled.
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/androidx.collection/collection-ktx/1.4.4/2ad14aed781c4a73ed4dbb421966d408a0a06686/collection-ktx-1.4.4.jar is d676d1a0b3500bb2ea2a3cf80f7909f3
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/789f36b28dbf4eab85043b8663431182/transformed/print-1.0.0 because:
+  Caching not enabled.
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/androidx.collection/collection-jvm/1.4.4/da13a7e557c430276b8cb490420effebc1398c0d/collection-jvm-1.4.4.jar is ba241b04a27bea0429a275bf595d5af5
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/androidx.annotation/annotation-jvm/1.8.1/b8a16fe526014b7941c1debaccaf9c5153692dbb/annotation-jvm-1.8.1.jar is d27e9cfe9c1ac6da8fdeac0c0926d77e
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/androidx.collection/collection-ktx/1.4.4/2ad14aed781c4a73ed4dbb421966d408a0a06686/collection-ktx-1.4.4.jar with cache key d676d1a0b3500bb2ea2a3cf80f7909f3
+Caching disabled for AarTransform: /home/runner/.gradle/caches/8.13/transforms/f2156cb381ff5bf1e2bd22374a0aee01/transformed/annotation-experimental-1.4.1 because:
+  Caching not enabled.
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-databind/2.17.2/e6deb029e5901e027c129341fac39e515066b68c/jackson-databind-2.17.2.jar is 56c37b1d3662737fb9aa0642d824f8c6
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/androidx.collection/collection-jvm/1.4.4/da13a7e557c430276b8cb490420effebc1398c0d/collection-jvm-1.4.4.jar with cache key ba241b04a27bea0429a275bf595d5af5
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-annotations/2.17.2/147b7b9412ffff24339f8aba080b292448e08698/jackson-annotations-2.17.2.jar is 80279d71dd103808ec1cb068d2c594c4
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-core/2.17.2/969a35cb35c86512acbadcdbbbfb044c877db814/jackson-core-2.17.2.jar is 2ca998ce16d458112f5f9f3c7b02829d
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-annotations/2.17.2/147b7b9412ffff24339f8aba080b292448e08698/jackson-annotations-2.17.2.jar with cache key 80279d71dd103808ec1cb068d2c594c4
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/androidx.annotation/annotation-jvm/1.8.1/b8a16fe526014b7941c1debaccaf9c5153692dbb/annotation-jvm-1.8.1.jar with cache key d27e9cfe9c1ac6da8fdeac0c0926d77e
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-databind/2.17.2/e6deb029e5901e027c129341fac39e515066b68c/jackson-databind-2.17.2.jar with cache key 56c37b1d3662737fb9aa0642d824f8c6
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/afc517584c66f863e791c9ba962c22f7/transformed/rules because:
+  Caching not enabled.
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.module/jackson-module-kotlin/2.17.2/67d4e4ec0538f59a28c92f7fa0b63bd2c8b0ef21/jackson-module-kotlin-2.17.2.jar is 625d968e2820612b3572edcb327687e3
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-core/2.17.2/969a35cb35c86512acbadcdbbbfb044c877db814/jackson-core-2.17.2.jar with cache key 2ca998ce16d458112f5f9f3c7b02829d
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-reflect/1.8.22/b52be44bc57cb6fd2169a29aefa4507c4e49c858/kotlin-reflect-1.8.22.jar is 15f3393a0f0747dabb23fbde1c8b1267
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.module/jackson-module-kotlin/2.17.2/67d4e4ec0538f59a28c92f7fa0b63bd2c8b0ef21/jackson-module-kotlin-2.17.2.jar with cache key 625d968e2820612b3572edcb327687e3
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/com.squareup.okhttp3/okhttp/4.12.0/2f4525d4a200e97e1b87449c2cd9bd2e25b7e8cd/okhttp-4.12.0.jar is 5464778c9e95845e267b1a0f98071548
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/com.squareup.okio/okio-jvm/3.6.0/5600569133b7bdefe1daf9ec7f4abeb6d13e1786/okio-jvm-3.6.0.jar is 3961270d18a5cf38d5cc9e8ed8d88a55
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-core-jvm/1.7.3/2b09627576f0989a436a00a4a54b55fa5026fb86/kotlinx-coroutines-core-jvm-1.7.3.jar is 80cf94a483bf2b70bb9d5215b44e6cac
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/com.squareup.okhttp3/okhttp/4.12.0/2f4525d4a200e97e1b87449c2cd9bd2e25b7e8cd/okhttp-4.12.0.jar with cache key 5464778c9e95845e267b1a0f98071548
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/com.squareup.okio/okio-jvm/3.6.0/5600569133b7bdefe1daf9ec7f4abeb6d13e1786/okio-jvm-3.6.0.jar with cache key 3961270d18a5cf38d5cc9e8ed8d88a55
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-reflect/1.8.22/b52be44bc57cb6fd2169a29aefa4507c4e49c858/kotlin-reflect-1.8.22.jar with cache key 15f3393a0f0747dabb23fbde1c8b1267
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-android/1.7.3/38d9cad3a0b03a10453b56577984bdeb48edeed5/kotlinx-coroutines-android-1.7.3.jar is 8cd5fcc414883c6fc36bf509b951fd98
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/ac6d30bb1ca1488371a20c696a70d8e1/transformed/rules because:
+  Caching not enabled.
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/70de51e65245a97681277055e4c1e747/transformed/rules because:
+  Caching not enabled.
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-core-jvm/1.7.3/2b09627576f0989a436a00a4a54b55fa5026fb86/kotlinx-coroutines-core-jvm-1.7.3.jar with cache key 80cf94a483bf2b70bb9d5215b44e6cac
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk8/1.9.10/c7510d64a83411a649c76f2778304ddf71d7437b/kotlin-stdlib-jdk8-1.9.10.jar is 4e87df1e34bdc179f928e50d6dcd8530
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/6b23169ac06b9adce7a0ace0a519a4fc/transformed/rules because:
+  Caching not enabled.
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-android/1.7.3/38d9cad3a0b03a10453b56577984bdeb48edeed5/kotlinx-coroutines-android-1.7.3.jar with cache key 8cd5fcc414883c6fc36bf509b951fd98
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk8/1.9.10/c7510d64a83411a649c76f2778304ddf71d7437b/kotlin-stdlib-jdk8-1.9.10.jar with cache key 4e87df1e34bdc179f928e50d6dcd8530
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk7/1.9.10/bc5bfc2690338defd5195b05c57562f2194eeb10/kotlin-stdlib-jdk7-1.9.10.jar is ecddd8fa130e9f1ef91aab55f90b05df
+Caching disabled for FilterShrinkerRulesTransform: /home/runner/.gradle/caches/8.13/transforms/9649550855f5fd23312ea8c10065469f/transformed/rules because:
+  Caching not enabled.
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/1.9.24/9928532f12c66ad816a625b3f9984f8368ca6d2b/kotlin-stdlib-1.9.24.jar is 5c680478aee0480997aea9dd18df805c
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.commonmark/commonmark/0.22.0/8aad0beb29c6a0978950f1e14e15c1b7df1ae937/commonmark-0.22.0.jar is 87f1fe626914cea47ece9d48c891d062
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk7/1.9.10/bc5bfc2690338defd5195b05c57562f2194eeb10/kotlin-stdlib-jdk7-1.9.10.jar with cache key ecddd8fa130e9f1ef91aab55f90b05df
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/info.debatty/java-string-similarity/2.0.0/52fe33d36fcf7999dc72b3e1e573bbcab9926ea2/java-string-similarity-2.0.0.jar is 997ece7893237ae29fa3011449dea627
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/23.0.0/8cc20c07506ec18e0834947b84a864bfc094484e/annotations-23.0.0.jar is 76e3cd93932cb4e7bb26f41495055c89
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/info.debatty/java-string-similarity/2.0.0/52fe33d36fcf7999dc72b3e1e573bbcab9926ea2/java-string-similarity-2.0.0.jar with cache key 997ece7893237ae29fa3011449dea627
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.commonmark/commonmark/0.22.0/8aad0beb29c6a0978950f1e14e15c1b7df1ae937/commonmark-0.22.0.jar with cache key 87f1fe626914cea47ece9d48c891d062
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/23.0.0/8cc20c07506ec18e0834947b84a864bfc094484e/annotations-23.0.0.jar with cache key 76e3cd93932cb4e7bb26f41495055c89
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/com.google.errorprone/error_prone_annotations/2.15.0/38c8485a652f808c8c149150da4e5c2b0bd17f9a/error_prone_annotations-2.15.0.jar is d01daa9bfc9e21ed257ab023ba9d90d0
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/1.9.24/9928532f12c66ad816a625b3f9984f8368ca6d2b/kotlin-stdlib-1.9.24.jar with cache key 5c680478aee0480997aea9dd18df805c
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/net.jcip/jcip-annotations/1.0/afba4942caaeaf46aab0b976afd57cc7c181467e/jcip-annotations-1.0.jar is a44e6956e59e30277480a0c6f3765ba1
+Build cache key for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/com.google.guava/listenablefuture/1.0/c949a840a6acbc5268d088e47b04177bf90b3cad/listenablefuture-1.0.jar is 425fb53a9f3643e0d22f62da354ac096
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/com.google.errorprone/error_prone_annotations/2.15.0/38c8485a652f808c8c149150da4e5c2b0bd17f9a/error_prone_annotations-2.15.0.jar with cache key d01daa9bfc9e21ed257ab023ba9d90d0
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/net.jcip/jcip-annotations/1.0/afba4942caaeaf46aab0b976afd57cc7c181467e/jcip-annotations-1.0.jar with cache key a44e6956e59e30277480a0c6f3765ba1
+Stored cache entry for ExtractProGuardRulesTransform: /home/runner/.gradle/caches/modules-2/files-2.1/com.google.guava/listenablefuture/1.0/c949a840a6acbc5268d088e47b04177bf90b3cad/listenablefuture-1.0.jar with cache key 425fb53a9f3643e0d22f62da354ac096
+Build cache key for task ':app:minifyMainlineReleaseWithR8' is 4c307a7439f47a7921e3727654646c73
+Task ':app:minifyMainlineReleaseWithR8' is not up-to-date because:
+  No history is available.
+R8 is a new Android code shrinker. If you experience any issues, please file a bug at
+https://issuetracker.google.com, using 'Shrinker (R8)' as component name.
+Current version is: 8.9.32.
+
+file or directory '/home/runner/work/Lichii/Lichii/src/android/app/build/intermediates/generated_proguard_file/mainlineRelease/mergeMainlineReleaseGeneratedProguardFiles/proguard.txt', not found
+INFO: /home/runner/work/Lichii/Lichii/src/android/app/build/intermediates/aapt_proguard_file/mainlineRelease/processMainlineReleaseResources/aapt_rules.txt:20:1-97: R8: Proguard configuration rule does not match anything: `-keep class android.widget.Space {
+  <init>(android.content.Context,android.util.AttributeSet);
+}`
+INFO: /home/runner/work/Lichii/Lichii/src/android/app/build/intermediates/default_proguard_files/global/proguard-android-optimize.txt-8.9.1:21:1-22:1: R8: Proguard configuration rule does not match anything: `-keep public class com.google.vending.licensing.ILicensingService {
+  <init>();
+}`
+INFO: /home/runner/work/Lichii/Lichii/src/android/app/build/intermediates/default_proguard_files/global/proguard-android-optimize.txt-8.9.1:22:1-23:1: R8: Proguard configuration rule does not match anything: `-keep public class com.android.vending.licensing.ILicensingService {
+  <init>();
+}`
+INFO: /home/runner/work/Lichii/Lichii/src/android/app/build/intermediates/default_proguard_files/global/proguard-android-optimize.txt-8.9.1:23:1-24:1: R8: Proguard configuration rule does not match anything: `-keep public class com.google.android.vending.licensing.ILicensingService {
+  <init>();
+}`
+INFO: /home/runner/work/Lichii/Lichii/src/android/app/build/intermediates/default_proguard_files/global/proguard-android-optimize.txt-8.9.1:55:1-57:2: R8: Proguard configuration rule does not match anything: `-keepclassmembers class * {
+  @android.webkit.JavascriptInterface <methods>;
+}`
+INFO: /home/runner/work/Lichii/Lichii/src/android/app/build/intermediates/default_proguard_files/global/proguard-android-optimize.txt-8.9.1:68:1-70:1: R8: Proguard configuration rule does not match anything: `-keep class android.support.annotation.Keep {
+  <init>();
+}`
+INFO: /home/runner/work/Lichii/Lichii/src/android/app/build/intermediates/default_proguard_files/global/proguard-android-optimize.txt-8.9.1:70:1-52: R8: Proguard configuration rule does not match anything: `-keep @android.support.annotation.Keep class * {
+  *;
+}`
+INFO: /home/runner/work/Lichii/Lichii/src/android/app/build/intermediates/default_proguard_files/global/proguard-android-optimize.txt-8.9.1:72:1-74:2: R8: Proguard configuration rule does not match anything: `-keepclasseswithmembers class * {
+  @android.support.annotation.Keep <methods>;
+}`
+INFO: /home/runner/work/Lichii/Lichii/src/android/app/build/intermediates/default_proguard_files/global/proguard-android-optimize.txt-8.9.1:76:1-78:2: R8: Proguard configuration rule does not match anything: `-keepclasseswithmembers class * {
+  @android.support.annotation.Keep <fields>;
+}`
+INFO: /home/runner/work/Lichii/Lichii/src/android/app/build/intermediates/default_proguard_files/global/proguard-android-optimize.txt-8.9.1:80:1-82:2: R8: Proguard configuration rule does not match anything: `-keepclasseswithmembers class * {
+  @android.support.annotation.Keep <init>(...);
+}`
+INFO: /home/runner/work/Lichii/Lichii/src/android/app/proguard-rules.pro:8:1-9:1: R8: Proguard configuration rule does not match anything: `-keep class org.ini4j.spi.IniParser {
+  <init>();
+}`
+INFO: /home/runner/work/Lichii/Lichii/src/android/app/proguard-rules.pro:9:1-10:1: R8: Proguard configuration rule does not match anything: `-keep class org.ini4j.spi.IniBuilder {
+  <init>();
+}`
+INFO: /home/runner/work/Lichii/Lichii/src/android/app/proguard-rules.pro:10:1-12:1: R8: Proguard configuration rule does not match anything: `-keep class org.ini4j.spi.IniFormatter {
+  <init>();
+}`
+INFO: /home/runner/.gradle/caches/8.13/transforms/89e2ff0b92e11b4840a2630082c2848f/transformed/fragment-1.8.6/proguard.txt:24:1-29:2: R8: Proguard configuration rule does not match anything: `-if class androidx.fragment.app.FragmentTransition {
+  private static androidx.fragment.app.FragmentTransitionImpl resolveSupportImpl();
+}
+-keep class androidx.transition.FragmentTransitionSupport {
+  public <init>();
+}`
+INFO: /home/runner/.gradle/caches/8.13/transforms/fc3e2500d2c4d2b63b899374134736bf/transformed/lifecycle-runtime-release/proguard.txt:10:1-12:2: R8: Proguard configuration rule does not match anything: `-keep class * implements androidx.lifecycle.GeneratedAdapter {
+  <init>(...);
+}`
+INFO: /home/runner/.gradle/caches/8.13/transforms/fc3e2500d2c4d2b63b899374134736bf/transformed/lifecycle-runtime-release/proguard.txt:14:1-16:2: R8: Proguard configuration rule does not match anything: `-keepclassmembers class ** {
+  @androidx.lifecycle.OnLifecycleEvent *;
+}`
+INFO: /home/runner/.gradle/caches/8.13/transforms/f507d38708d030f5a155aae3c813074b/transformed/lifecycle-viewmodel-release/proguard.txt:5:1-7:2: R8: Proguard configuration rule does not match anything: `-keepclassmembers,allowrepackaging,allowobfuscation class * extends androidx.lifecycle.AndroidViewModel {
+  <init>(android.app.Application);
+}`
+INFO: /home/runner/.gradle/caches/8.13/transforms/7236498e2ce5a8e58cde7c8bcf9b7764/transformed/lifecycle-viewmodel-savedstate-2.8.7/proguard.txt:5:1-7:2: R8: Proguard configuration rule does not match anything: `-keepclassmembers,allowrepackaging,allowobfuscation class * extends androidx.lifecycle.AndroidViewModel {
+  <init>(android.app.Application,androidx.lifecycle.SavedStateHandle);
+}`
+INFO: /home/runner/.gradle/caches/8.13/transforms/afc517584c66f863e791c9ba962c22f7/transformed/rules/lib/META-INF/proguard/androidx-annotations.pro:8:1-10:2: R8: Proguard configuration rule does not match anything: `-keepclasseswithmembers class * {
+  @androidx.annotation.Keep <fields>;
+}`
+INFO: /home/runner/.gradle/caches/8.13/transforms/afc517584c66f863e791c9ba962c22f7/transformed/rules/lib/META-INF/proguard/androidx-annotations.pro:12:1-14:2: R8: Proguard configuration rule does not match anything: `-keepclasseswithmembers class * {
+  @androidx.annotation.Keep <init>(...);
+}`
+
+> Task :app:lintVitalAnalyzeMainlineRelease
+Build cache key for task ':app:lintVitalAnalyzeMainlineRelease' is e1dd7a9724e90ad73c00900cb879e507
+Task ':app:lintVitalAnalyzeMainlineRelease' is not up-to-date because:
+  No history is available.
+Android Lint: Reusing lint classloader 31.9.1_false
+Stored cache entry for task ':app:lintVitalAnalyzeMainlineRelease' with cache key e1dd7a9724e90ad73c00900cb879e507
+Resolve mutations for :app:lintVitalReportMainlineRelease (Thread[Execution worker,5,main]) started.
+:app:lintVitalReportMainlineRelease (Thread[Execution worker,5,main]) started.
+
+> Task :app:lintVitalReportMainlineRelease
+Caching disabled for task ':app:lintVitalReportMainlineRelease' because:
+  Caching has been disabled for the task
+Task ':app:lintVitalReportMainlineRelease' is not up-to-date because:
+  No history is available.
+Android Lint: Reusing lint classloader 31.9.1_false
+Resolve mutations for :app:lintVitalMainlineRelease (Thread[Execution worker,5,main]) started.
+:app:lintVitalMainlineRelease (Thread[Execution worker,5,main]) started.
+
+> Task :app:lintVitalMainlineRelease
+Caching disabled for task ':app:lintVitalMainlineRelease' because:
+  Caching has been disabled for the task
+Task ':app:lintVitalMainlineRelease' is not up-to-date because:
+  Task.upToDateWhen is false.
+AAPT2 aapt2-8.9.1-12782657-linux Daemon #0: shutdown
+AAPT2 aapt2-8.9.1-12782657-linux Daemon #1: shutdown
+AAPT2 aapt2-8.9.1-12782657-linux Daemon #2: shutdown
+
+> Task :app:minifyMainlineReleaseWithR8
+Stored cache entry for task ':app:minifyMainlineReleaseWithR8' with cache key 4c307a7439f47a7921e3727654646c73
+Resolve mutations for :app:compileMainlineReleaseArtProfile (Thread[Execution worker Thread 2,5,main]) started.
+:app:compileMainlineReleaseArtProfile (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :app:buildMainlineReleasePreBundle (Thread[Execution worker,5,main]) started.
+:app:buildMainlineReleasePreBundle (Thread[Execution worker,5,main]) started.
+
+> Task :app:compileMainlineReleaseArtProfile
+Build cache key for task ':app:compileMainlineReleaseArtProfile' is 3d6768e401c5caf5410412053cdca8d2
+Task ':app:compileMainlineReleaseArtProfile' is not up-to-date because:
+  No history is available.
+Stored cache entry for task ':app:compileMainlineReleaseArtProfile' with cache key 3d6768e401c5caf5410412053cdca8d2
+
+> Task :app:buildMainlineReleasePreBundle
+Caching disabled for task ':app:buildMainlineReleasePreBundle' because:
+  Caching has been disabled for the task
+Task ':app:buildMainlineReleasePreBundle' is not up-to-date because:
+  No history is available.
+Resolve mutations for :app:packageMainlineRelease (Thread[Execution worker,5,main]) started.
+:app:packageMainlineRelease (Thread[Execution worker,5,main]) started.
+Resolve mutations for :app:packageMainlineReleaseBundle (Thread[Execution worker Thread 2,5,main]) started.
+:app:packageMainlineReleaseBundle (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:packageMainlineRelease
+Custom actions are attached to task ':app:packageMainlineRelease'.
+Caching disabled for task ':app:packageMainlineRelease' because:
+  Caching has been disabled for the task
+Task ':app:packageMainlineRelease' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':app:packageMainlineRelease'.
+
+> Task :app:packageMainlineReleaseBundle
+Caching disabled for task ':app:packageMainlineReleaseBundle' because:
+  Caching has been disabled for the task
+Task ':app:packageMainlineReleaseBundle' is not up-to-date because:
+  No history is available.
+Resolve mutations for :app:signMainlineReleaseBundle (Thread[Execution worker Thread 2,5,main]) started.
+:app:signMainlineReleaseBundle (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :app:createMainlineReleaseApkListingFileRedirect (Thread[Execution worker,5,main]) started.
+:app:createMainlineReleaseApkListingFileRedirect (Thread[Execution worker,5,main]) started.
+
+> Task :app:createMainlineReleaseApkListingFileRedirect
+Caching disabled for task ':app:createMainlineReleaseApkListingFileRedirect' because:
+  Caching has been disabled for the task
+Task ':app:createMainlineReleaseApkListingFileRedirect' is not up-to-date because:
+  No history is available.
+Resolve mutations for :app:assembleMainlineRelease (Thread[Execution worker,5,main]) started.
+:app:assembleMainlineRelease (Thread[Execution worker,5,main]) started.
+
+> Task :app:assembleMainlineRelease
+Skipping task ':app:assembleMainlineRelease' as it has no actions.
+
+> Task :app:signMainlineReleaseBundle
+Caching disabled for task ':app:signMainlineReleaseBundle' because:
+  Caching has been disabled for the task
+Task ':app:signMainlineReleaseBundle' is not up-to-date because:
+  No history is available.
+Resolve mutations for :app:produceMainlineReleaseBundleIdeListingFile (Thread[Execution worker Thread 2,5,main]) started.
+:app:produceMainlineReleaseBundleIdeListingFile (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:produceMainlineReleaseBundleIdeListingFile
+Caching disabled for task ':app:produceMainlineReleaseBundleIdeListingFile' because:
+  Fast task
+Task ':app:produceMainlineReleaseBundleIdeListingFile' is not up-to-date because:
+  No history is available.
+Resolve mutations for :app:createMainlineReleaseBundleListingFileRedirect (Thread[Execution worker Thread 2,5,main]) started.
+:app:createMainlineReleaseBundleListingFileRedirect (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:createMainlineReleaseBundleListingFileRedirect
+Caching disabled for task ':app:createMainlineReleaseBundleListingFileRedirect' because:
+  Caching has been disabled for the task
+Task ':app:createMainlineReleaseBundleListingFileRedirect' is not up-to-date because:
+  No history is available.
+Resolve mutations for :app:bundleMainlineRelease (Thread[Execution worker Thread 2,5,main]) started.
+:app:bundleMainlineRelease (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:bundleMainlineRelease
+Skipping task ':app:bundleMainlineRelease' as it has no actions.
+Resolve mutations for :app:copyMainlineReleaseOutputs (Thread[Execution worker Thread 2,5,main]) started.
+:app:copyMainlineReleaseOutputs (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:copyMainlineReleaseOutputs
+Caching disabled for task ':app:copyMainlineReleaseOutputs' because:
+  Not worth caching
+Task ':app:copyMainlineReleaseOutputs' is not up-to-date because:
+  No history is available.
+Android Lint: Disposing Uast application environment in lint classloader [31.9.1_false]
+
+[Incubating] Problems report is available at: file:///home/runner/work/Lichii/Lichii/src/android/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 39m 24s
+106 actionable tasks: 105 executed, 1 from cache
+-- Done! APK and AAB artifacts are in /home/runner/work/Lichii/Lichii/artifacts
+total 176936
+-rw-r--r-- 1 runner runner 98573265 Nov 27 20:01 app-mainline-release.aab
+-rw-r--r-- 1 runner runner 82604180 Nov 27 20:01 app-mainline-release.apk
