@@ -307,6 +307,12 @@ void RendererVulkan::Composite(std::span<const Tegra::FramebufferConfig> framebu
     if (!render_window.IsShown()) {
         return;
     }
+    if (rasterizer.FramePresentSkipped()) {
+        // The screen keeps the last frame shown.
+        gpu.RendererFrameEndNotify();
+        rasterizer.TickFrame();
+        return;
+    }
 
     if (VideoCommon::StutterTrace::Enabled()) {
         VideoCommon::StutterTrace::OnPresent();

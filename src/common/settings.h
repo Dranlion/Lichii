@@ -386,6 +386,18 @@ struct Values {
                                            true,
                                            true};
 
+    // Hokkaido: frames left undrawn after each drawn one (0 to 3). A game whose logic advances once
+    // per presented frame keeps its speed when the GPU can't keep up, and shows fewer frames.
+    SwitchableSetting<int, true> frame_skip{linkage,
+                                            0,
+                                            0,
+                                            3,
+                                            "frame_skip",
+                                            Category::Renderer,
+                                            Specialization::Scalar,
+                                            true,
+                                            true};
+
     SwitchableSetting<ScalingFilter> scaling_filter{linkage,
                                                     ScalingFilter::ScaleForce,
                                                     "scaling_filter",
@@ -1236,6 +1248,11 @@ u64 GetCurrentProgramID();
 // Whether the program being loaded is a Switch 2 one (set by the core before the GPU starts).
 void SetCurrentProgramIsSwitch2(bool is_switch2);
 bool CurrentProgramIsSwitch2();
+
+// Value of a numeric EDEN_NX2_* environment switch for the running program. The variable holds a
+// plain number for every game, or a comma separated list of <title id>:<number> entries, where a
+// plain number in the list applies to the titles not named. 0 when unset or not matched.
+u32 PerTitleEnv(const char* name);
 
 /// Whether GPU-written memory is flushed back when the CPU reads it: the setting, or a title
 /// that requires it.
