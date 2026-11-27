@@ -513,6 +513,13 @@ public:
 
     void SetGPUDirtyManagers(std::span<Core::GPUDirtyMemoryManager> managers);
 
+    /// NCE: a guest load from a GPU-cached page. Downloads the GPU's data and makes the page
+    /// readable; false when the page is not GPU-cached or loads are taken as writes.
+    bool HandleNceRead(Common::ProcessAddress vaddr);
+
+    /// Takes read permission back from the pages HandleNceRead opened (reactive flushing).
+    void ReprotectNceReads();
+
     bool InvalidateNCE(Common::ProcessAddress vaddr, size_t size);
 #ifdef HAS_NATIVE_PAGE_PROTECTION
     std::optional<u64> RecoverNceAccess(u64 fault_address, bool write,

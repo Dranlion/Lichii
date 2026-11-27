@@ -693,7 +693,7 @@ struct Memory::Impl {
     /// Read traps replace reactive flushing's blanket read protection of every cached page: only
     /// pages the GPU writes are protected, and each one only until its first read
     /// (EDEN_NX2_READ_TRAPS=0 turns them off). Under NCE every fault is taken as a write, so they
-    /// are not used there.
+    /// are not used there, except where NCE handles loads as reads (NceReadsEnabled).
     bool ReadTrapsEnabled() const {
         static const bool disabled = [] {
             const char* value = std::getenv("EDEN_NX2_READ_TRAPS");
@@ -702,10 +702,78 @@ struct Memory::Impl {
         return !disabled && current_page_table->fastmem_arena &&
                !Settings::ReactiveFlushing() &&
 #ifdef HAS_NCE
-               !Settings::IsNceEnabled();
+               (!Settings::IsNceEnabled() || NceReadsEnabled());
 #else
                Settings::values.cpu_backend.GetValue() != Settings::CpuBackend::Nce;
 #endif
+    }
+
+    /// Android's NCE takes a guest load from a GPU-cached page as a read, as the slow path of a
+    /// JIT does: the GPU's data is downloaded and the page handed to the CPU for reading only.
+    /// Taken as a write, the load threw away what the GPU had drawn there and re-uploaded guest
+    /// memory over it (Pokemon Pokopia's sky was black on every phone). Pokopia only: other games
+    /// keep the write path they were tested with. EDEN_NX2_NCE_READS=0 turns it off.
+    /// (Hokkaido 5e2c4b38, 74cb62b5, a1f6cd13.)
+    static bool NceReadsEnabled() {
+#ifdef __ANDROID__
+        static constexpr u64 PokemonPokopia = 0x0400A3A01EE4C000ULL;
+        static const bool enabled = [] {
+            const char* value = std::getenv("EDEN_NX2_NCE_READS");
+            return value == nullptr || value[0] != '0';
+        }();
+        return enabled && Settings::GetCurrentProgramID() == PokemonPokopia;
+#else
+        return false;
+#endif
+    }
+
+    bool HandleNceRead(u64 vaddr) {
+        if (!NceReadsEnabled() || !current_page_table->fastmem_arena) {
+            return false;
+        }
+        const u64 base = Common::AlignDown(vaddr, LICHII_PAGESIZE);
+        const auto is_cached = [&] {
+            return AddressSpaceContains(*current_page_table, base, LICHII_PAGESIZE) &&
+                   std::as_const(current_page_table->entries)[base >> LICHII_PAGEBITS].Type() ==
+                       Common::PageType::RasterizerCachedMemory;
+        };
+        if (!is_cached()) {
+            return false;
+        }
+        HandleRasterizerDownload(base, LICHII_PAGESIZE);
+        std::scoped_lock lk{nce_read_mutex};
+        if (!is_cached()) {
+            // Handed back to the CPU meanwhile: its permissions are already the CPU's.
+            return true;
+        }
+        // Writes stay trapped, so the GPU caches still see them.
+        host_buffer->Protect(base, LICHII_PAGESIZE, Common::MemoryPermission::Read);
+#ifdef __ANDROID__
+        // A separate heap page that is not resident only records the permission: map it, or the
+        // load faults again forever (Mario Golf: Super Rush hung leaving a course).
+        host_buffer->DeferredMapSeparateHeap(base);
+#endif
+        if (Settings::ReactiveFlushing()) {
+            // Reactive flushing reads every GPU write: take the page back at the next present.
+            nce_read_pages.push_back(base);
+        }
+        return true;
+    }
+
+    /// Takes read permission back from the pages HandleNceRead handed out, so that the GPU's later
+    /// writes reach the CPU's next reads (reactive flushing only, once per present).
+    void ReprotectNceReads() {
+        std::scoped_lock lk{nce_read_mutex};
+        for (const u64 base : nce_read_pages) {
+            const bool cached =
+                AddressSpaceContains(*current_page_table, base, LICHII_PAGESIZE) &&
+                std::as_const(current_page_table->entries)[base >> LICHII_PAGEBITS].Type() ==
+                    Common::PageType::RasterizerCachedMemory;
+            if (cached) {
+                host_buffer->Protect(base, LICHII_PAGESIZE, Common::MemoryPermission{});
+            }
+        }
+        nce_read_pages.clear();
     }
 
     void RasterizerArmReadTraps(u64 vaddr, u64 size) {
@@ -1301,6 +1369,8 @@ struct Memory::Impl {
     std::set<u64> armed_read_traps;
     std::atomic<size_t> armed_read_trap_count{};
     std::mutex read_trap_mutex;
+    std::vector<u64> nce_read_pages;
+    std::mutex nce_read_mutex;
     std::array<GPUDirtyState, Core::Hardware::NUM_CPU_CORES> rasterizer_write_areas{};
     std::array<Common::ScratchBuffer<u32>, Core::Hardware::NUM_CPU_CORES> scratch_buffers{};
     std::span<Core::GPUDirtyMemoryManager> gpu_dirty_managers;
@@ -1518,6 +1588,14 @@ void Memory::RasterizerArmReadTraps(Common::ProcessAddress vaddr, u64 size) {
 
 void Memory::MarkRegionDebug(Common::ProcessAddress vaddr, u64 size, bool debug) {
     impl->MarkRegionDebug(GetInteger(vaddr), size, debug);
+}
+
+bool Memory::HandleNceRead(Common::ProcessAddress vaddr) {
+    return impl->HandleNceRead(GetInteger(vaddr));
+}
+
+void Memory::ReprotectNceReads() {
+    impl->ReprotectNceReads();
 }
 
 bool Memory::InvalidateNCE(Common::ProcessAddress vaddr, size_t size) {

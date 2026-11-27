@@ -128,6 +128,15 @@ void LoadOverrides(std::uint64_t program_id, const VideoCore::RendererBase& rend
         case TitleID::NinjaGaidenRagebound:
             Settings::values.use_squashed_iterated_blend = true;
             break;
+#ifdef __ANDROID__
+        case TitleID::PokemonPokopia:
+            // Its sky is drawn from GPU results the CPU reads back, and stays black without
+            // reactive flushing, which phones turn off by default (Hokkaido d4df53b3, d029ce76).
+            if (Settings::values.cpu_backend.GetValue() == Settings::CpuBackend::Nce) {
+                Settings::values.force_reactive_flushing = true;
+            }
+            break;
+#endif
         case TitleID::DuskbloodsNetworkTest:
             // The game reads values its GPU passes wrote (the tone pass's exposure among them)
             // back on the CPU. Without reactive flushing it reads stale ones and the whole picture
