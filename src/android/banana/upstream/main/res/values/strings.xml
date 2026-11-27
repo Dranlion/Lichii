@@ -1441,4 +1441,7 @@
     <string name="game_fast_fp16_shader_math">Fast FP16 shader math</string>
     <string name="game_fp16_on_turnip_faster">16-bit half precision on Turnip: faster shader math, lower heat</string>
     <string name="game_fp16_default_precision">Default precision</string>
+    <string name="game_live_cpu_and_gpu_clocks">Live CPU and GPU clocks</string>
+    <string name="game_cpu_gpu_and_skin_temperatures">CPU, GPU and skin temperatures</string>
+    <string name="game_power_draw">Power draw</string>
 </resources>

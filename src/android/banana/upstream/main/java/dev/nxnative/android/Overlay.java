@@ -62,6 +62,9 @@ final class Overlay {
             {"battery", Tx.s(R.string.game_battery_temperature_and_level)},
             {"tag", Tx.s(R.string.game_build_tag)},
             {"memory", Tx.s(R.string.game_memory_the_game_s_and)},
+            {"clocks", Tx.s(R.string.game_live_cpu_and_gpu_clocks)},
+            {"temps", Tx.s(R.string.game_cpu_gpu_and_skin_temperatures)},
+            {"power", Tx.s(R.string.game_power_draw)},
     };
 
     /** The three choices of the "Building shaders" label (Prefs.layerLabel, LayerStatus.LABEL_*), in that order */
@@ -94,7 +97,9 @@ final class Overlay {
     private final Context ctx;
     private final PowerManager power;
     private List<Cluster> clusters;   // read once: /sys/devices/system/cpu/cpufreq/policy*, main cluster first
-    private int ticks, thermal = -1, level = -1, noted = -2, batLevel = -1;
+    private int ticks, thermal = -1, level = -1, noted = -2, batLevel = -1, batVolt = -1;
+    private final HwMonitor hw;
+    private String hwTemps;
     private float headroom = Float.NaN, batTemp = Float.NaN;
     private boolean charging;
     private long notedAt;
@@ -108,7 +113,7 @@ final class Overlay {
     private volatile long rss = -1, memTotal, memAvail;
     private volatile boolean memLow;
 
-    Overlay(Context c) { ctx = c; power = c.getSystemService(PowerManager.class); am = c.getSystemService(ActivityManager.class); }
+    Overlay(Context c) { ctx = c; power = c.getSystemService(PowerManager.class); am = c.getSystemService(ActivityManager.class); hw = new HwMonitor(c); }
 
     /** On the memory thread: this process's resident set (the host and the game run in it) and the phone's memory */
     private void readMemory() {
@@ -165,6 +170,7 @@ final class Overlay {
         int st = b.getIntExtra(BatteryManager.EXTRA_STATUS, -1);
         batLevel = l >= 0 && s > 0 ? l * 100 / s : -1;
         batTemp = t != Integer.MIN_VALUE ? t / 10f : Float.NaN;
+        batVolt = b.getIntExtra(BatteryManager.EXTRA_VOLTAGE, -1);
         // plugged in counts: the PNM-N49 reports "discharging" on a 5 V charger that only holds the level
         charging = st == BatteryManager.BATTERY_STATUS_CHARGING || st == BatteryManager.BATTERY_STATUS_FULL || b.getIntExtra(BatteryManager.EXTRA_PLUGGED, 0) != 0;
     }
@@ -185,7 +191,7 @@ final class Overlay {
         return lv;
     }
 
-    private static void line(SpannableStringBuilder s, String t) { s.append(s.length() > 0 ? "\n" : "").append(t); }
+    private static void line(SpannableStringBuilder s, String t) { if (t == null) return; s.append(s.length() > 0 ? "\n" : "").append(t); }
 
     /** "CPU 2.7/3.6" and a line per further cluster ("3.1/4.6 GHz"): cap / top clock in GHz, main cluster first */
     private void caps(SpannableStringBuilder s) {
@@ -204,12 +210,13 @@ final class Overlay {
     CharSequence tick() {
         ticks++;
         boolean fps = Prefs.overlayItem(ctx, "fps"), dot = Prefs.overlayItem(ctx, "throttle"), gpu = Prefs.overlayItem(ctx, "gpu"),
-                cpu = Prefs.overlayItem(ctx, "cpu"), bat = Prefs.overlayItem(ctx, "battery"), mem = Prefs.overlayItem(ctx, "memory");
-        if (!fps && !dot && !gpu && !cpu && !bat && !mem) return null;
+                cpu = Prefs.overlayItem(ctx, "cpu"), bat = Prefs.overlayItem(ctx, "battery"), mem = Prefs.overlayItem(ctx, "memory"),
+                clocks = Prefs.overlayItem(ctx, "clocks"), temps = Prefs.overlayItem(ctx, "temps"), watts = Prefs.overlayItem(ctx, "power");
+        if (!fps && !dot && !gpu && !cpu && !bat && !mem && !clocks && !temps && !watts) return null;
         if (mem) askMemory();
         if (dot || cpu) readCpu();
         if (dot) { readThermal(); level = level(); note(); }
-        if (bat) readBattery();
+        if (bat || watts) readBattery();
         boolean fresh = (fps || gpu) && Native.fps(rate);
 
         // One short item a line, so that the block fits in the black bar right of the game's 16:9 picture on a wide phone and stays off the game's own HUD
@@ -230,8 +237,14 @@ final class Overlay {
         if (fps && rate[3] < 0) line(s, "no LSFG");
         if (gpu && fresh && rate[5] >= 0) line(s, String.format(Locale.ROOT, "GPU %.1f ms", rate[5]));
         if (cpu) caps(s);
+        if (clocks) line(s, hw.clocks());
+        if (temps) {
+            if (ticks % 4 == 1 || hwTemps == null) hwTemps = hw.temps();   // every 2 s
+            line(s, hwTemps);
+        }
         if (bat && batLevel >= 0)
             line(s, (Float.isNaN(batTemp) ? "" : String.format(Locale.ROOT, "%.0f°C ", batTemp)) + batLevel + (charging ? "% ⚡\uFE0E" : "%"));
+        if (watts) line(s, hw.power(batVolt));
         if (mem && memTotal > 0) {   // two short lines, as the others: the game process's resident set, then the phone's RAM in use / total, "low" in red when Android says so
             line(s, MemText.app(rss));
             line(s, MemText.system(memTotal, memAvail));

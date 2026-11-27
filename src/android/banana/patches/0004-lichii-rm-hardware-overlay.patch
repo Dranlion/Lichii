@@ -1,0 +1,258 @@
+diff --git a/main/java/dev/nxnative/android/HwMonitor.java b/main/java/dev/nxnative/android/HwMonitor.java
+new file mode 100644
+index 00000000..67511fc6
+--- /dev/null
++++ b/main/java/dev/nxnative/android/HwMonitor.java
+@@ -0,0 +1,145 @@
++package dev.nxnative.android;
++
++import android.content.Context;
++import android.os.BatteryManager;
++
++import java.io.File;
++import java.io.IOException;
++import java.nio.charset.StandardCharsets;
++import java.nio.file.Files;
++import java.util.ArrayList;
++import java.util.List;
++import java.util.Locale;
++
++/**
++ * Lichii RM: the overlay's live hardware readings (Overlay.tick, twice a second while the overlay shows them): each CPU cluster's current clock, the GPU's clock and
++ * load, the hottest CPU, GPU and skin sensors, and the power the phone draws. Everything comes from sysfs and BatteryManager, which an app may read on most phones; a
++ * path the kernel or SELinux keeps closed is tried once and then left out, so an item shows what this phone allows and nothing else.
++ */
++final class HwMonitor {
++    private static final class Zone { File temp; String type; }
++
++    private final BatteryManager battery;
++    private List<File> cpuClocks;            // policy*/scaling_cur_freq, main cluster (most cores) first
++    private File gpuClock, gpuBusy;          // the first readable of the known kgsl paths, or null
++    private List<Zone> cpuZones, gpuZones, skinZones;
++    private boolean gpuLooked;
++
++    HwMonitor(Context c) { battery = c.getSystemService(BatteryManager.class); }
++
++    private static String read(File f) {
++        try { return new String(Files.readAllBytes(f.toPath()), StandardCharsets.US_ASCII).trim(); }
++        catch (IOException | RuntimeException e) { return null; }
++    }
++
++    private static long readLong(File f) {
++        String s = f != null ? read(f) : null;
++        if (s == null) return -1;
++        try { return Long.parseLong(s.split("\\s+")[0]); } catch (NumberFormatException e) { return -1; }
++    }
++
++    private static File firstReadable(String... paths) {
++        for (String p : paths) {
++            File f = new File(p);
++            if (readLong(f) >= 0) return f;
++        }
++        return null;
++    }
++
++    private void findCpu() {
++        cpuClocks = new ArrayList<>();
++        File[] ps = new File("/sys/devices/system/cpu/cpufreq").listFiles((d, n) -> n.startsWith("policy"));
++        if (ps == null) return;
++        List<long[]> order = new ArrayList<>();   // {cores, max, index}
++        for (int i = 0; i < ps.length; i++) {
++            String rel = read(new File(ps[i], "related_cpus"));
++            long cores = rel == null ? 1 : rel.split("\\s+").length;
++            order.add(new long[] {cores, readLong(new File(ps[i], "cpuinfo_max_freq")), i});
++        }
++        order.sort((a, b) -> a[0] != b[0] ? Long.compare(b[0], a[0]) : Long.compare(a[1], b[1]));
++        for (long[] o : order) {
++            File f = new File(ps[(int) o[2]], "scaling_cur_freq");
++            if (readLong(f) > 0) cpuClocks.add(f);
++        }
++    }
++
++    private void findGpu() {
++        gpuLooked = true;
++        gpuClock = firstReadable("/sys/class/kgsl/kgsl-3d0/devfreq/cur_freq", "/sys/class/kgsl/kgsl-3d0/gpuclk",
++                "/sys/class/kgsl/kgsl-3d0/clock_mhz");
++        gpuBusy = firstReadable("/sys/class/kgsl/kgsl-3d0/gpu_busy_percentage", "/sys/class/kgsl/kgsl-3d0/devfreq/gpu_load");
++    }
++
++    private void findZones() {
++        cpuZones = new ArrayList<>(); gpuZones = new ArrayList<>(); skinZones = new ArrayList<>();
++        File[] zs = new File("/sys/class/thermal").listFiles((d, n) -> n.startsWith("thermal_zone"));
++        if (zs == null) return;
++        for (File z : zs) {
++            String type = read(new File(z, "type"));
++            File temp = new File(z, "temp");
++            if (type == null || readLong(temp) == -1) continue;
++            Zone zone = new Zone(); zone.temp = temp; zone.type = type.toLowerCase(Locale.ROOT);
++            if (zone.type.startsWith("cpu") || zone.type.contains("cpuss") || zone.type.contains("apc")) cpuZones.add(zone);
++            else if (zone.type.startsWith("gpu")) gpuZones.add(zone);
++            else if (zone.type.contains("skin") || zone.type.contains("xo-therm") || zone.type.contains("quiet-therm") || zone.type.contains("shell")) skinZones.add(zone);
++        }
++    }
++
++    /** The hottest readable sensor of a group in °C, NaN when none reads (sysfs gives millidegrees, some kernels degrees) */
++    private static float hottest(List<Zone> zones) {
++        float best = Float.NaN;
++        for (Zone z : zones) {
++            long v = readLong(z.temp);
++            if (v == -1) continue;
++            float c = v > 1000 || v < -1000 ? v / 1000f : v;
++            if (c < -40 || c > 150) continue;
++            if (Float.isNaN(best) || c > best) best = c;
++        }
++        return best;
++    }
++
++    private static void line(StringBuilder s, String t) { if (t != null && !t.isEmpty()) s.append(s.length() > 0 ? "\n" : "").append(t); }
++
++    /** "CPU 4.0 4.2 GHz" (current clock per cluster, main first), "GPU 1.2 GHz 87%"; null when nothing reads */
++    String clocks() {
++        if (cpuClocks == null) findCpu();
++        if (!gpuLooked) findGpu();
++        StringBuilder s = new StringBuilder();
++        StringBuilder cpu = new StringBuilder();
++        for (File f : cpuClocks) {
++            long khz = readLong(f);
++            if (khz > 0) cpu.append(cpu.length() > 0 ? " " : "").append(String.format(Locale.ROOT, "%.1f", khz / 1e6));
++        }
++        if (cpu.length() > 0) line(s, "CPU " + cpu + " GHz");
++        long hz = readLong(gpuClock), busy = readLong(gpuBusy);
++        if (hz > 0 || busy >= 0) {
++            // cur_freq and gpuclk give Hz, clock_mhz MHz
++            double ghz = hz <= 0 ? -1 : hz > 10_000_000 ? hz / 1e9 : hz / 1e3;
++            line(s, "GPU" + (ghz > 0 ? String.format(Locale.ROOT, " %.2f GHz", ghz) : "") + (busy >= 0 ? " " + Math.min(busy, 100) + "%" : ""));
++        }
++        return s.length() > 0 ? s.toString() : null;
++    }
++
++    /** "CPU 61° GPU 55°" and "Skin 39°"; null when no sensor reads */
++    String temps() {
++        if (cpuZones == null) findZones();
++        float cpu = hottest(cpuZones), gpu = hottest(gpuZones), skin = hottest(skinZones);
++        StringBuilder s = new StringBuilder();
++        StringBuilder soc = new StringBuilder();
++        if (!Float.isNaN(cpu)) soc.append(String.format(Locale.ROOT, "CPU %.0f°", cpu));
++        if (!Float.isNaN(gpu)) soc.append(soc.length() > 0 ? " " : "").append(String.format(Locale.ROOT, "GPU %.0f°", gpu));
++        line(s, soc.toString());
++        if (!Float.isNaN(skin)) line(s, String.format(Locale.ROOT, "Skin %.0f°", skin));
++        return s.length() > 0 ? s.toString() : null;
++    }
++
++    /** The power the phone draws from (or puts into) its battery, "7.4 W"; null when the current does not read. voltageMv from the battery broadcast */
++    String power(int voltageMv) {
++        if (battery == null || voltageMv <= 0) return null;
++        long ua = battery.getLongProperty(BatteryManager.BATTERY_PROPERTY_CURRENT_NOW);
++        if (ua == Long.MIN_VALUE || ua == 0) return null;
++        // Microamps on most phones, milliamps on some: a value under 20 A read as mA would be far too small
++        double amps = Math.abs(ua) > 20_000 ? Math.abs(ua) / 1e6 : Math.abs(ua) / 1e3;
++        return String.format(Locale.ROOT, "%.1f W", amps * voltageMv / 1000.0);
++    }
++}
+diff --git a/main/java/dev/nxnative/android/Overlay.java b/main/java/dev/nxnative/android/Overlay.java
+index 4042521f..0bb9d5ce 100644
+--- a/main/java/dev/nxnative/android/Overlay.java
++++ b/main/java/dev/nxnative/android/Overlay.java
+@@ -62,6 +62,9 @@ final class Overlay {
+             {"battery", Tx.s(R.string.game_battery_temperature_and_level)},
+             {"tag", Tx.s(R.string.game_build_tag)},
+             {"memory", Tx.s(R.string.game_memory_the_game_s_and)},
++            {"clocks", Tx.s(R.string.game_live_cpu_and_gpu_clocks)},
++            {"temps", Tx.s(R.string.game_cpu_gpu_and_skin_temperatures)},
++            {"power", Tx.s(R.string.game_power_draw)},
+     };
+ 
+     /** The three choices of the "Building shaders" label (Prefs.layerLabel, LayerStatus.LABEL_*), in that order */
+@@ -94,7 +97,9 @@ final class Overlay {
+     private final Context ctx;
+     private final PowerManager power;
+     private List<Cluster> clusters;   // read once: /sys/devices/system/cpu/cpufreq/policy*, main cluster first
+-    private int ticks, thermal = -1, level = -1, noted = -2, batLevel = -1;
++    private int ticks, thermal = -1, level = -1, noted = -2, batLevel = -1, batVolt = -1;
++    private final HwMonitor hw;
++    private String hwTemps;
+     private float headroom = Float.NaN, batTemp = Float.NaN;
+     private boolean charging;
+     private long notedAt;
+@@ -108,7 +113,7 @@ final class Overlay {
+     private volatile long rss = -1, memTotal, memAvail;
+     private volatile boolean memLow;
+ 
+-    Overlay(Context c) { ctx = c; power = c.getSystemService(PowerManager.class); am = c.getSystemService(ActivityManager.class); }
++    Overlay(Context c) { ctx = c; power = c.getSystemService(PowerManager.class); am = c.getSystemService(ActivityManager.class); hw = new HwMonitor(c); }
+ 
+     /** On the memory thread: this process's resident set (the host and the game run in it) and the phone's memory */
+     private void readMemory() {
+@@ -165,6 +170,7 @@ final class Overlay {
+         int st = b.getIntExtra(BatteryManager.EXTRA_STATUS, -1);
+         batLevel = l >= 0 && s > 0 ? l * 100 / s : -1;
+         batTemp = t != Integer.MIN_VALUE ? t / 10f : Float.NaN;
++        batVolt = b.getIntExtra(BatteryManager.EXTRA_VOLTAGE, -1);
+         // plugged in counts: the PNM-N49 reports "discharging" on a 5 V charger that only holds the level
+         charging = st == BatteryManager.BATTERY_STATUS_CHARGING || st == BatteryManager.BATTERY_STATUS_FULL || b.getIntExtra(BatteryManager.EXTRA_PLUGGED, 0) != 0;
+     }
+@@ -185,7 +191,7 @@ final class Overlay {
+         return lv;
+     }
+ 
+-    private static void line(SpannableStringBuilder s, String t) { s.append(s.length() > 0 ? "\n" : "").append(t); }
++    private static void line(SpannableStringBuilder s, String t) { if (t == null) return; s.append(s.length() > 0 ? "\n" : "").append(t); }
+ 
+     /** "CPU 2.7/3.6" and a line per further cluster ("3.1/4.6 GHz"): cap / top clock in GHz, main cluster first */
+     private void caps(SpannableStringBuilder s) {
+@@ -204,12 +210,13 @@ final class Overlay {
+     CharSequence tick() {
+         ticks++;
+         boolean fps = Prefs.overlayItem(ctx, "fps"), dot = Prefs.overlayItem(ctx, "throttle"), gpu = Prefs.overlayItem(ctx, "gpu"),
+-                cpu = Prefs.overlayItem(ctx, "cpu"), bat = Prefs.overlayItem(ctx, "battery"), mem = Prefs.overlayItem(ctx, "memory");
+-        if (!fps && !dot && !gpu && !cpu && !bat && !mem) return null;
++                cpu = Prefs.overlayItem(ctx, "cpu"), bat = Prefs.overlayItem(ctx, "battery"), mem = Prefs.overlayItem(ctx, "memory"),
++                clocks = Prefs.overlayItem(ctx, "clocks"), temps = Prefs.overlayItem(ctx, "temps"), watts = Prefs.overlayItem(ctx, "power");
++        if (!fps && !dot && !gpu && !cpu && !bat && !mem && !clocks && !temps && !watts) return null;
+         if (mem) askMemory();
+         if (dot || cpu) readCpu();
+         if (dot) { readThermal(); level = level(); note(); }
+-        if (bat) readBattery();
++        if (bat || watts) readBattery();
+         boolean fresh = (fps || gpu) && Native.fps(rate);
+ 
+         // One short item a line, so that the block fits in the black bar right of the game's 16:9 picture on a wide phone and stays off the game's own HUD
+@@ -230,8 +237,14 @@ final class Overlay {
+         if (fps && rate[3] < 0) line(s, "no LSFG");
+         if (gpu && fresh && rate[5] >= 0) line(s, String.format(Locale.ROOT, "GPU %.1f ms", rate[5]));
+         if (cpu) caps(s);
++        if (clocks) line(s, hw.clocks());
++        if (temps) {
++            if (ticks % 4 == 1 || hwTemps == null) hwTemps = hw.temps();   // every 2 s
++            line(s, hwTemps);
++        }
+         if (bat && batLevel >= 0)
+             line(s, (Float.isNaN(batTemp) ? "" : String.format(Locale.ROOT, "%.0f°C ", batTemp)) + batLevel + (charging ? "% ⚡\uFE0E" : "%"));
++        if (watts) line(s, hw.power(batVolt));
+         if (mem && memTotal > 0) {   // two short lines, as the others: the game process's resident set, then the phone's RAM in use / total, "low" in red when Android says so
+             line(s, MemText.app(rss));
+             line(s, MemText.system(memTotal, memAvail));
+diff --git a/main/res/values-fr/strings.xml b/main/res/values-fr/strings.xml
+index f9e023eb..c8e72cdb 100644
+--- a/main/res/values-fr/strings.xml
++++ b/main/res/values-fr/strings.xml
+@@ -1365,4 +1365,7 @@
+     <string name="game_fast_fp16_shader_math">Calcul de shaders FP16 rapide</string>
+     <string name="game_fp16_on_turnip_faster">Demi-précision 16 bits sur Turnip : shaders plus rapides, moins de chaleur</string>
+     <string name="game_fp16_default_precision">Précision par défaut</string>
++    <string name="game_live_cpu_and_gpu_clocks">Fréquences CPU et GPU en direct</string>
++    <string name="game_cpu_gpu_and_skin_temperatures">Températures CPU, GPU et coque</string>
++    <string name="game_power_draw">Consommation électrique</string>
+ </resources>
+diff --git a/main/res/values/strings.xml b/main/res/values/strings.xml
+index ca0e63e7..1ac0dde0 100644
+--- a/main/res/values/strings.xml
++++ b/main/res/values/strings.xml
+@@ -1441,4 +1441,7 @@
+     <string name="game_fast_fp16_shader_math">Fast FP16 shader math</string>
+     <string name="game_fp16_on_turnip_faster">16-bit half precision on Turnip: faster shader math, lower heat</string>
+     <string name="game_fp16_default_precision">Default precision</string>
++    <string name="game_live_cpu_and_gpu_clocks">Live CPU and GPU clocks</string>
++    <string name="game_cpu_gpu_and_skin_temperatures">CPU, GPU and skin temperatures</string>
++    <string name="game_power_draw">Power draw</string>
+ </resources>
