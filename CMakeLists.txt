@@ -339,6 +339,25 @@ if (ARCHITECTURE_arm64 AND (ANDROID OR LINUX))
     add_compile_definitions(HAS_NCE=1)
 endif()
 
+# Tune the emulator's own code for one phone's CPU (guest code runs natively under NCE or through
+# the JIT, which this does not change). LICHII_ANDROID_CPU=<name> as for clang's -mcpu, e.g.
+# oryon-1 for Snapdragon 8 Elite phones; a CPU the compiler does not know falls back to
+# LICHII_ANDROID_CPU_FALLBACK (an -march value, armv8.7-a by default). Only for an APK meant for
+# that CPU: code built this way may not run on older ones.
+set(LICHII_ANDROID_CPU "" CACHE STRING "Android: -mcpu to tune the emulator for (empty: generic)")
+set(LICHII_ANDROID_CPU_FALLBACK "armv8.7-a" CACHE STRING "Android: -march when LICHII_ANDROID_CPU is unknown")
+if (ANDROID AND ARCHITECTURE_arm64 AND NOT LICHII_ANDROID_CPU STREQUAL "")
+    include(CheckCXXCompilerFlag)
+    check_cxx_compiler_flag("-mcpu=${LICHII_ANDROID_CPU}" LICHII_HAS_ANDROID_CPU_FLAG)
+    if (LICHII_HAS_ANDROID_CPU_FLAG)
+        message(STATUS "Android CPU tuning: -mcpu=${LICHII_ANDROID_CPU}")
+        add_compile_options(-mcpu=${LICHII_ANDROID_CPU})
+    else()
+        message(STATUS "Android CPU tuning: -mcpu=${LICHII_ANDROID_CPU} unknown, -march=${LICHII_ANDROID_CPU_FALLBACK}")
+        add_compile_options(-march=${LICHII_ANDROID_CPU_FALLBACK})
+    endif()
+endif()
+
 if (ARCHITECTURE_arm64 AND CMAKE_SYSTEM_NAME STREQUAL "Darwin")
     set(HAS_HYPERVISOR 1)
     add_compile_definitions(HAS_HYPERVISOR=1)

@@ -71,6 +71,8 @@ class DriverFetcherFragment : Fragment() {
         DriverRepo("KIMCHI Turnip", "K11MCH1/AdrenoToolsDrivers", 2, true, SortMode.PublishTime),
         DriverRepo("Weab-Chan Freedreno", "Weab-chan/freedreno_turnip-CI", 3),
         DriverRepo("Whitebelyash Turnip", "whitebelyash/freedreno_turnip-CI", sort=4, false, SortMode.PublishTime),
+        // Turnip builds with an A8xx package (Adreno 830/840/850: Snapdragon 8 Elite phones).
+        DriverRepo("Banner's Turnip (A8xx)", "The412Banner/Banners-Turnip", sort=5, false, SortMode.PublishTime),
     )
 
     private val driverMap = listOf(

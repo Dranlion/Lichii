@@ -64,7 +64,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "dev.lichii.android"
+        applicationId = "dev.dranlion.lichii"
         minSdk = 24
         targetSdk = 36
         versionName = getGitVersion()
@@ -81,12 +81,12 @@ android {
                         "-DENABLE_QT=0", // Don't use QT
                         "-DENABLE_WEB_SERVICE=1", // Enable web service
                         "-DANDROID_ARM_NEON=true", // cryptopp requires Neon to work
-                        "-DYUZU_USE_CPM=ON",
+                        "-DLICHII_USE_CPM=ON",
                         "-DCPMUTIL_FORCE_BUNDLED=ON",
-                        "-DYUZU_USE_BUNDLED_FFMPEG=ON",
+                        "-DLICHII_USE_BUNDLED_FFMPEG=ON",
                         "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON",
                         "-DBUILD_TESTING=OFF",
-                        "-DYUZU_TESTS=OFF",
+                        "-DLICHII_TESTS=OFF",
                         "-DDYNARMIC_TESTS=OFF",
                         *extraCMakeArgs.toTypedArray()
                     )
@@ -190,8 +190,8 @@ android {
             isDefault = true
             minSdk = 33
 
-            manifestPlaceholders += mapOf("appNameBase" to "Hokkaido")
-            resValue("string", "app_name_suffixed", "Hokkaido")
+            manifestPlaceholders += mapOf("appNameBase" to "Lichii RM")
+            resValue("string", "app_name_suffixed", "Lichii RM")
 
             ndk {
                 abiFilters += listOf("arm64-v8a")
@@ -225,7 +225,7 @@ android {
 
             externalNativeBuild {
                 cmake {
-                    arguments.add("-DYUZU_LEGACY=ON")
+                    arguments.add("-DLICHII_LEGACY=ON")
                 }
             }
 
