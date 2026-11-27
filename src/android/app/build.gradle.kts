@@ -1,6 +1,7 @@
 // SPDX-FileCopyrightText: Copyright 2026 Eden Emulator Project
 // SPDX-License-Identifier: GPL-3.0-or-later
 
+// SPDX-FileCopyrightText: Copyright yuzu/Citra Emulator Project
 // SPDX-License-Identifier: GPL-2.0-or-later
 
 // import android.annotation.SuppressLint
@@ -32,7 +33,7 @@ val edenDir = project(":Eden").projectDir
 
 @Suppress("UnstableApiUsage")
 android {
-    namespace = "io.github.zortos293.lichii"
+    namespace = "org.yuzu.yuzu_emu"
 
     compileSdkVersion = "android-36"
     ndkVersion = "28.2.13676358"
@@ -63,7 +64,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "dev.eden.eden_emulator"
+        applicationId = "dev.lichii.android"
         minSdk = 24
         targetSdk = 36
         versionName = getGitVersion()
@@ -72,7 +73,7 @@ android {
         externalNativeBuild {
             cmake {
                 val extraCMakeArgs =
-                    (project.findProperty("LICHII_ANDROID_ARGS") as String?)?.split("\\s+".toRegex())
+                    (project.findProperty("YUZU_ANDROID_ARGS") as String?)?.split("\\s+".toRegex())
                         ?: emptyList()
 
                 arguments.addAll(
@@ -80,12 +81,12 @@ android {
                         "-DENABLE_QT=0", // Don't use QT
                         "-DENABLE_WEB_SERVICE=1", // Enable web service
                         "-DANDROID_ARM_NEON=true", // cryptopp requires Neon to work
-                        "-DLICHII_USE_CPM=ON",
+                        "-DYUZU_USE_CPM=ON",
                         "-DCPMUTIL_FORCE_BUNDLED=ON",
-                        "-DLICHII_USE_BUNDLED_FFMPEG=ON",
+                        "-DYUZU_USE_BUNDLED_FFMPEG=ON",
                         "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON",
                         "-DBUILD_TESTING=OFF",
-                        "-DLICHII_TESTS=OFF",
+                        "-DYUZU_TESTS=OFF",
                         "-DDYNARMIC_TESTS=OFF",
                         *extraCMakeArgs.toTypedArray()
                     )
@@ -189,8 +190,8 @@ android {
             isDefault = true
             minSdk = 33
 
-            manifestPlaceholders += mapOf("appNameBase" to "Eden")
-            resValue("string", "app_name_suffixed", "Eden")
+            manifestPlaceholders += mapOf("appNameBase" to "Hokkaido")
+            resValue("string", "app_name_suffixed", "Hokkaido")
 
             ndk {
                 abiFilters += listOf("arm64-v8a")
@@ -224,7 +225,7 @@ android {
 
             externalNativeBuild {
                 cmake {
-                    arguments.add("-DLICHII_LEGACY=ON")
+                    arguments.add("-DYUZU_LEGACY=ON")
                 }
             }
 
@@ -269,7 +270,7 @@ android {
 
         // apply nightly suffix I/A
         resValue("string", "app_name_suffixed", "$currentName$suffix")
-        resValue("string", "app_name", "Eden$suffix")
+        resValue("string", "app_name", "$currentName$suffix")
     }
 
     sourceSets {
@@ -330,6 +331,8 @@ play {
 }
 
 dependencies {
+    // Banana Native, the per-game "Banana Native" engine (GameEngine): the mainline flavor only (Android 13+).
+    "mainlineImplementation"(project(":banana"))
     implementation("androidx.core:core-ktx:1.15.0")
     implementation("androidx.appcompat:appcompat:1.7.0")
     implementation("androidx.recyclerview:recyclerview:1.4.0")
@@ -376,6 +379,10 @@ fun getGitVersion(): String {
         listOf(
             "git",
             "describe",
+            // Release tags are lightweight; android-latest moves with every test build.
+            "--tags",
+            "--match",
+            "android-[0-9]*",
             "--always",
             "--long"
         )
@@ -385,7 +392,9 @@ fun getGitVersion(): String {
     } else {
         gitVersion
     }
-    return versionName.ifEmpty { "0.0" }
+    // Releases are tagged android-<version> and titled "Hokkaido <version>": report the plain
+    // version, so updaters (EmuHub) that compare it with the release see the same one.
+    return versionName.removePrefix("android-").ifEmpty { "0.0" }
 }
 
 afterEvaluate {

@@ -81,7 +81,6 @@
         <item>0</item>
         <item>7</item>
         <item>14</item>
-        <item>15</item>
         <item>9</item>
         <item>10</item>
         <item>15</item>
@@ -302,16 +301,6 @@
         <item>15</item>
     </integer-array>
 
-    <string-array name="ootAntiAliasingNames">
-        <item>@string/oot_anti_aliasing_game</item>
-        <item>@string/oot_anti_aliasing_no_sharpening</item>
-    </string-array>
-
-    <integer-array name="ootAntiAliasingValues">
-        <item>0</item>
-        <item>1</item>
-    </integer-array>
-
     <string-array name="rendererAntiAliasingNames">
         <item>@string/anti_aliasing_none</item>
         <item>@string/anti_aliasing_fxaa</item>
@@ -467,7 +456,6 @@
         <item>13</item>
         <item>14</item>
         <item>15</item>
-        <item>15</item>
         <item>16</item>
         <item>17</item>
         <item>18</item>
@@ -477,6 +465,7 @@
         <item>22</item>
         <item>23</item>
         <item>24</item>
+        <item>25</item>
     </integer-array>
 
     <string-array name="outputEngineEntries">
@@ -562,6 +551,26 @@
         <item>@string/dma_accuracy_safe</item>
     </string-array>
     <integer-array name="dmaAccuracyValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </integer-array>
+
+    <string-array name="ootAntiAliasingNames">
+        <item>@string/oot_anti_aliasing_game</item>
+        <item>@string/oot_anti_aliasing_no_sharpening</item>
+    </string-array>
+    <integer-array name="ootAntiAliasingValues">
+        <item>0</item>
+        <item>1</item>
+    </integer-array>
+
+    <string-array name="framesAheadNames">
+        <item>@string/frames_ahead_auto</item>
+        <item>@string/frames_ahead_off</item>
+        <item>@string/frames_ahead_on</item>
+    </string-array>
+    <integer-array name="framesAheadValues">
         <item>0</item>
         <item>1</item>
         <item>2</item>

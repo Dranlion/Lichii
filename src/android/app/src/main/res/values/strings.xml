@@ -2,16 +2,16 @@
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
 
     <!-- General application strings -->
-    <string name="app_name" translatable="false">Eglantine</string>
+    <string name="app_name" translatable="false">Hokkaido</string>
     <string name="app_disclaimer">This software will run games for the Nintendo Switch game console. No game titles or keys are included.&lt;br /&gt;&lt;br /&gt;Before you begin, please locate your <![CDATA[<b> prod.keys </b>]]> file on your device storage.&lt;br /&gt;&lt;br /&gt;<![CDATA[<a href=\"https://git.eden-emu.dev/eden-emu/eden/src/branch/master/docs/user/QuickStart.md\">Learn more</a>]]></string>
     <string name="notice_notification_channel_name">Notices and errors</string>
     <string name="notice_notification_channel_id" translatable="false">noticesAndErrors</string>
     <string name="notice_notification_channel_description">Shows notifications when something goes wrong.</string>
     <string name="notification_permission_not_granted">Notification permission not granted!</string>
-    <string name="app_notification_channel_name" translatable="false">Eglantine</string>
+    <string name="app_notification_channel_name" translatable="false">Hokkaido</string>
     <string name="app_notification_channel_id" translatable="false">Eden</string>
-    <string name="app_notification_channel_description">Eglantine Switch emulator notifications</string>
-    <string name="app_notification_running">Eglantine is Running</string>
+    <string name="app_notification_channel_description">Hokkaido Switch 2 emulator notifications</string>
+    <string name="app_notification_running">Hokkaido is running</string>
     <string name="seconds">Seconds</string>
 
     <!-- Spinbox strings -->
@@ -208,7 +208,7 @@
 
     <!-- Setup strings -->
     <string name="welcome">Welcome!</string>
-    <string name="welcome_description">Learn how to setup &lt;b>Eden&lt;/b> and jump into emulation.</string>
+    <string name="welcome_description">Learn how to setup &lt;b>Hokkaido&lt;/b> and jump into emulation.</string>
     <string name="get_started">Get started</string>
     <string name="keys">Keys</string>
     <string name="keys_description">Select your &lt;b>prod.keys&lt;/b> file with the button below.</string>
@@ -246,21 +246,24 @@
     <string name="home_settings">Settings</string>
     <string name="empty_gamelist">No files were found or no game directory has been selected yet.</string>
     <string name="manage_game_folders">Manage game folders</string>
-    <string name="select_games_folder_description">Allows Eden to populate the games list</string>
+    <string name="select_games_folder_description">Allows Hokkaido to populate the games list</string>
     <string name="add_games_warning">Skip selecting games folder?</string>
     <string name="add_games_warning_description">Games won\'t be displayed in the Games list if a folder isn\'t selected.</string>
+    <string name="add_games_warning_help">https://yuzu-mirror.github.io/help/quickstart/#dumping-games</string>
     <string name="home_search_games">Search games</string>
     <string name="search_settings">Search settings</string>
     <string name="install_prod_keys">Install prod.keys</string>
     <string name="install_prod_keys_description">Required to decrypt retail games</string>
     <string name="install_prod_keys_warning">Skip adding keys?</string>
     <string name="install_prod_keys_warning_description">Valid keys are required to emulate retail games. Only homebrew apps will function if you continue.</string>
+    <string name="install_prod_keys_warning_help">https://yuzu-mirror.github.io/help/quickstart/#guide-introduction</string>
     <string name="install_firmware_warning">Skip adding firmware?</string>
     <string name="emulator_data">Setup Emulator Data</string>
     <string name="emulator_data_description">Keys are required in order for the emulator to work and firmware is recommended and required for using the QLaunch applet</string>
     <string name="permissions">Grant Permissions</string>
     <string name="permissions_description">Grant optional permissions to use specific features of the emulator</string>
     <string name="install_firmware_warning_description">Many games require access to firmware to run properly.</string>
+    <string name="install_firmware_warning_help">https://yuzu-mirror.github.io/help/quickstart/#guide-introduction</string>
     <string name="notifications">Notifications</string>
     <string name="notifications_description">Grant the notification permission with the button below.</string>
     <string name="permission_denied">Permission denied</string>
@@ -380,11 +383,11 @@
     <string name="settings_description">Configure emulator settings</string>
     <string name="search_recently_played">Recently played</string>
     <string name="search_recently_added">Recently added</string>
-    <string name="open_user_folder">Open Eden folder</string>
-    <string name="open_user_folder_description">Manage Eden\'s internal files</string>
+    <string name="open_user_folder">Open Hokkaido folder</string>
+    <string name="open_user_folder_description">Manage Hokkaido\'s internal files</string>
     <string name="app_settings_description">Modify the behavior and look of the app</string>
     <string name="no_file_manager">No file manager found</string>
-    <string name="notification_no_directory_link">Could not open Eden directory</string>
+    <string name="notification_no_directory_link">Could not open Hokkaido directory</string>
     <string name="notification_no_directory_link_description">Please locate the user folder with the file manager\'s side panel manually.</string>
     <string name="manage_save_data">Manage save data</string>
     <string name="manage_save_data_description">Save data found. Please select an option below.</string>
@@ -402,10 +405,10 @@
     <string name="firmware_installed_failure_description">Make sure the firmware nca files are at the root of the zip and try again.</string>
     <string name="firmware_uninstalled_failure">Firmware uninstallation failed</string>
     <string name="share_log">Share debug logs</string>
-    <string name="share_log_description">Share Eden\'s log file to debug issues</string>
+    <string name="share_log_description">Share Hokkaido\'s log file to debug issues</string>
     <string name="share_log_missing">No log file found</string>
     <string name="share_gpu_log">Share GPU logs</string>
-    <string name="share_gpu_log_description">Share Eden\'s GPU log file to debug graphics issues</string>
+    <string name="share_gpu_log_description">Share Hokkaido\'s GPU log file to debug graphics issues</string>
     <string name="share_gpu_log_missing">No GPU log file found</string>
     <string name="install_game_content">Install game content</string>
     <string name="install_game_content_description">Install game updates or DLC</string>
@@ -417,10 +420,11 @@
     <string name="install_game_content_success">Game content(s) installed successfully</string>
     <string name="install_game_content_success_install">%1$d installed successfully</string>
     <string name="install_game_content_success_overwrite">%1$d overwritten successfully</string>
+    <string name="install_game_content_help_link">https://yuzu-mirror.github.io/help/quickstart/#dumping-installed-updates</string>
     <string name="custom_driver_not_supported">Custom drivers not supported</string>
     <string name="custom_driver_not_supported_description">Custom driver loading isn\'t currently supported for this device.\nCheck this option again in the future to see if support was added!</string>
-    <string name="manage_lichii_data">Manage Eden data</string>
-    <string name="manage_lichii_data_description">Import/export firmware, keys, user data, and more!</string>
+    <string name="manage_yuzu_data">Manage Hokkaido data</string>
+    <string name="manage_yuzu_data_description">Import/export firmware, keys, user data, and more!</string>
     <string name="game_folders">Game folders</string>
     <string name="deep_scan">Deep scan</string>
     <string name="add_game_folder">Add game folder</string>
@@ -440,6 +444,7 @@
 
     <string name="keys_missing">Encryption keys are missing</string>
     <string name="keys_missing_description">Firmware and retail games cannot be decrypted</string>
+    <string name="keys_missing_help">https://yuzu-mirror.github.io/help/quickstart/#dumping-decryption-keys</string>
 
     <string name="uninstall_firmware">Uninstall firmware</string>
     <string name="uninstall_firmware_description">Uninstalling the firmware will remove it from the device and may affect game compatibility.</string>
@@ -453,6 +458,17 @@
     <string name="error_keys_invalid_filename">Verify your keys file has a .keys extension and try again.</string>
     <string name="error_keys_failed_init">Keys failed to initialize. Check that your dumping tools are up to date and re-dump keys.</string>
 
+    <!-- Loose ExeFS (Switch 2) launch strings -->
+    <string name="launch_exefs_folder">Launch ExeFS game folder</string>
+    <string name="exefs_folder_no_main">No exefs/main found in the selected folder or its subfolders</string>
+    <string name="exefs_folder_choose">Choose which ExeFS to launch</string>
+    <string name="exefs_folder_bad_path">Could not resolve the selected folder to a storage path</string>
+    <string name="exefs_folder_needs_permission">Grant all files access, then select the folder again</string>
+    <string name="exefs_access_title">Allow all files access</string>
+    <string name="exefs_access_description">A game folder holds loose Switch 2 games (exefs folders). Hokkaido can only list them with all files access.</string>
+    <string name="exefs_access_allow">Allow</string>
+    <string name="exefs_access_not_now">Not now</string>
+
     <!-- Applet launcher strings -->
     <string name="qlaunch_applet">Qlaunch</string>
     <string name="qlaunch_description">Launch applications from the system home screen</string>
@@ -460,7 +476,7 @@
     <string name="applets_description">Launch system applets using installed firmware</string>
     <string name="applets_error_firmware">Firmware not installed</string>
     <string name="applets_error_applet">Applet not available</string>
-    <string name="applets_error_description"><![CDATA[Please ensure your prod.keys file and firmware are installed and try again.]]></string>
+    <string name="applets_error_description"><![CDATA[Please ensure your <a href=\"https://yuzu-mirror.github.io/help/quickstart/#dumping-prodkeys-and-titlekeys\">prod.keys</a> file and <a href=\"https://yuzu-mirror.github.io/help/quickstart/#dumping-system-firmware\">firmware</a> are installed and try again.]]></string>
     <string name="album_applet">Album</string>
     <string name="album_applet_description">See images stored in the user screenshots folder with the system photo viewer</string>
     <string name="mii_edit_applet">Mii edit</string>
@@ -478,15 +494,15 @@
     <string name="copied_to_clipboard">Copied to clipboard</string>
     <string name="about_app_description">An open-source Switch emulator</string>
     <string name="contributors">Contributors</string>
-    <string name="contributors_description">People who made Eden for Android possible</string>
-    <string name="contributors_link" translatable="false">https://git.eden-emu.dev/eden-emu/eden/activity/contributors</string>
-    <string name="licenses_description">Projects that make Eden for Android possible</string>
+    <string name="contributors_description">People who made Hokkaido for Android possible</string>
+    <string name="contributors_link" translatable="false">https://github.com/pavelgajdo/Hokkaido/graphs/contributors</string>
+    <string name="licenses_description">Projects that make Hokkaido for Android possible</string>
     <string name="build">Build</string>
     <string name="user_data">User data</string>
     <string name="user_data_description">Import/export all app data.\n\nWhen importing user data, all existing user data will be deleted!\n\nImporting data from Citron may cause issues. It\'s recommended to manually import all needed data.</string>
     <string name="exporting_user_data">Exporting user data…</string>
     <string name="importing_user_data">Importing user data…</string>
-    <string name="invalid_lichii_backup">Invalid Eden backup</string>
+    <string name="invalid_yuzu_backup">Invalid Hokkaido backup</string>
     <string name="user_data_export_success">User data exported successfully</string>
     <string name="user_data_import_success">User data imported successfully</string>
     <string name="user_data_export_cancelled">Export cancelled</string>
@@ -495,11 +511,14 @@
     <string name="stoat_link" translatable="false">https://stt.gg/qKgFEAbH</string>
     <string name="x_link" translatable="false">https://nitter.poast.org/edenemuofficial</string>
     <string name="website_link" translatable="false">https://eden-emu.dev</string>
-    <string name="github_link" translatable="false">https://git.eden-emu.dev/eden-emu</string>
+    <string name="github_link" translatable="false">https://github.com/pavelgajdo/Hokkaido</string>
+    <string name="youtube_link" translatable="false">https://www.youtube.com/channel/UCZUn9ye37XvofJ4sgFSINMw</string>
 
     <!-- General settings strings -->
     <string name="frame_limit_enable">Limit speed</string>
     <string name="frame_limit_enable_description">Limits emulation speed to a specified percentage of normal speed.</string>
+    <string name="frame_skip">Frame skip</string>
+    <string name="frame_skip_description">Frames left undrawn after each drawn one. A game that slows down when the phone cannot keep up runs at its own speed again, but shows fewer frames. 0 draws every frame.</string>
     <string name="frame_limit_slider">Limit speed percent</string>
     <string name="frame_limit_slider_description">Specifies the percentage to limit emulation speed. 100% is the normal speed. Values higher or lower will increase or decrease the speed limit.</string>
     <string name="turbo_speed_limit">Turbo speed</string>
@@ -550,10 +569,6 @@
     <string name="fsr_sharpness">FSR/SGSR sharpness</string>
     <string name="fsr_sharpness_description">Determines how sharpened the image will look while using FSR or SGSR filters</string>
     <string name="renderer_anti_aliasing">Anti-aliasing method</string>
-    <string name="oot_anti_aliasing">Ocarina of Time anti-aliasing</string>
-    <string name="oot_anti_aliasing_description">The Legend of Zelda: Ocarina of Time only. Game: the game\'s own anti-aliasing network, which sharpens heavily. No sharpening: the image as the game renders it, without the network (faster; pairs well with a higher resolution). Takes effect when the game starts.</string>
-    <string name="oot_anti_aliasing_game">Game</string>
-    <string name="oot_anti_aliasing_no_sharpening">No sharpening</string>
 
 
     <string name="advanced">Advanced</string>
@@ -598,8 +613,8 @@
     <string name="emulate_bgr565_description">Fixes problems with inverted colors in games or strange artifacts or strange shadows.</string>
     <string name="rescale_hack">Enable Legacy Rescale Pass</string>
     <string name="rescale_hack_description">Enables a legacy handling for the rescale configuration pass for games by using a quick rescale path</string>
-    <string name="renderer_asynchronous_shaders">Don\'t wait for shaders that are still compiling</string>
-    <string name="renderer_asynchronous_shaders_description">On (default): a draw or compute pass whose shader is still compiling is skipped for a few frames, so a new shader costs a brief pop-in instead of a freeze. Off (accurate): the game waits for every shader, so nothing is ever missing, but each new shader can freeze the game for up to a few seconds.</string>
+    <string name="renderer_asynchronous_shaders">Use asynchronous shaders</string>
+    <string name="renderer_asynchronous_shaders_description">Compiles shaders asynchronously. This may reduce stutters but may also introduce glitches.</string>
     <string name="gpu_unswizzle_settings">GPU Unswizzle Settings</string>
     <string name="gpu_unswizzle_settings_description">Configure GPU-based texture unswizzling parameters or disable it entirely. Adjust these settings to balance performance and texture loading quality.</string>
     <string name="gpu_unswizzle_enable">Enable GPU Unswizzle</string>
@@ -654,7 +669,7 @@
     <string name="extended_logging">Enable extended logging</string>
     <string name="extended_logging_description">Increases the maximum log file size from 100 MiB to 1 GiB.</string>
     <string name="log_filter">Log filter</string>
-    <string name="log_filter_description">Controls Eden\'s log categories. Example: *:Info Service.LM:Debug</string>
+    <string name="log_filter_description">Controls Hokkaido\'s log categories. Example: *:Info Service.LM:Debug</string>
 
     <!-- GPU Logging strings -->
     <string name="gpu_logging_header">GPU Logging</string>
@@ -903,7 +918,7 @@
     <string name="clear_shader_cache_warning_description">You will experience more stuttering as the shader cache regenerates</string>
     <string name="cleared_shaders_successfully">Cleared shaders successfully</string>
     <string name="driver_shader_wipe_dialog_title">Shaders Cleared</string>
-    <string name="driver_shader_wipe_dialog_message">Eden has automatically cleared all shader caches to maintain Vulkan pipeline validation. This is required when switching GPU drivers to prevent crashes and graphical corruption. You may experience some stuttering as shaders rebuild.</string>
+    <string name="driver_shader_wipe_dialog_message">Hokkaido has automatically cleared all shader caches to maintain Vulkan pipeline validation. This is required when switching GPU drivers to prevent crashes and graphical corruption. You may experience some stuttering as shaders rebuild.</string>
     <string name="addons_game">Addons: %1$s</string>
     <string name="save_data">Save data</string>
     <string name="save_data_description">Manage save data specific to this game</string>
@@ -911,6 +926,7 @@
     <string name="delete_save_data_description">Removes all save data specific to this game</string>
     <string name="delete_save_data_warning_description">This irrecoverably removes all of this game\'s save data. Are you sure you want to continue?</string>
     <string name="save_data_deleted_successfully">Save data deleted successfully</string>
+    <string name="save_data_delete_failed">Some save data could not be deleted</string>
     <string name="select_content_type">Content type</string>
     <string name="updates_and_dlc">Updates and DLC</string>
     <string name="mods_and_cheats">Mods and cheats</string>
@@ -941,11 +957,11 @@
 
     <!-- ROM loading errors -->
     <string name="loader_error_encrypted">Your ROM is encrypted</string>
-    <string name="loader_error_encrypted_roms_description">Please redump your game cartridges or installed titles.</string>
-    <string name="loader_error_encrypted_keys_description"><![CDATA[Please ensure your prod.keys file is installed so that games can be decrypted.]]></string>
+    <string name="loader_error_encrypted_roms_description"><![CDATA[Please follow the guides to redump your <a href=\"https://yuzu-mirror.github.io/help/quickstart/#dumping-physical-titles-game-cards\">game cartridges</a> or <a href=\"https://yuzu-mirror.github.io/help/quickstart/#dumping-digital-titles-eshop\">installed titles</a>.]]></string>
+    <string name="loader_error_encrypted_keys_description"><![CDATA[Please ensure your <a href=\"https://yuzu-mirror.github.io/help/quickstart/#dumping-prodkeys-and-titlekeys\">prod.keys</a> file is installed so that games can be decrypted.]]></string>
     <string name="loader_error_video_core">An error occurred initializing the video core</string>
     <string name="loader_error_memory">Not enough memory to start the game</string>
-    <string name="loader_error_memory_description">Lichii could not allocate the game\'s memory. Close other applications to free memory, then try again.</string>
+    <string name="loader_error_memory_description">Hokkaido could not allocate the game\'s memory. Close other applications to free memory, then try again.</string>
     <string name="loader_error_video_core_description">This is usually caused by an incompatible GPU driver. Installing a custom GPU driver may resolve this problem.</string>
     <string name="loader_error_file_not_found">ROM file does not exist</string>
 
@@ -1135,6 +1151,67 @@
     <string name="gpu_fence_behavior_immediate">Immediate</string>
     <string name="gpu_fence_behavior_balanced">Balanced</string>
     <string name="gpu_fence_behavior_accurate">Accurate</string>
+    <string name="frames_ahead">Present a frame ahead</string>
+    <string name="frames_ahead_description">Switch 2 games: lets the game prepare the next frame while the GPU still draws the current one. Usually faster; a few games misbehave with it on. Auto picks per game as tested.</string>
+    <string name="game_engine">Engine</string>
+    <string name="banana_options">Banana Native options</string>
+    <string name="banana_options_description">Full vegetation, RAM saver and soft textures for this game. Changes take effect at its next start.</string>
+    <string name="banana_option_on">%1$s on</string>
+    <string name="banana_option_off">%1$s off</string>
+    <string name="banana_option_vegetation">Full vegetation</string>
+    <string name="banana_option_vegetation_description">All grass and foliage. Off: less of it, and less GPU work.</string>
+    <string name="banana_option_ram_saver">RAM saver</string>
+    <string name="banana_option_ram_saver_description">Keeps texture data in a file instead of in RAM, so the game needs less memory. In Ocarina of Time it can leave holes in the terrain.</string>
+    <string name="banana_option_ram_saver_strong">RAM saver: Strong</string>
+    <string name="banana_option_ram_saver_strong_description">Even less memory: the two finest texture levels left out, a smaller texture cache and one background pipeline at a time. Includes the RAM saver.</string>
+    <string name="banana_option_soft_textures">Soft textures</string>
+    <string name="banana_option_soft_textures_description">Large textures at a lower resolution, so the game needs less memory. Textures look softer up close.</string>
+    <string name="banana_pack_import">Import Banana Native pack</string>
+    <string name="banana_pack_import_description">Use a pack this game already has in the Banana Native app, so it starts without preparing again. In Banana Native: the game\'s Manage › Export pack…</string>
+    <string name="banana_pack_import_working">Copying and checking the pack. A large pack takes a few minutes; keep Hokkaido open.</string>
+    <string name="banana_pack_import_done">Pack imported</string>
+    <string name="banana_pack_import_done_message">%1$s now starts on Banana Native without preparing. Shaders Banana Native built while you played are not in an exported pack: the game builds them again while you play.</string>
+    <string name="banana_pack_import_failed">Pack not imported</string>
+    <string name="banana_pack_import_failed_message">Nothing was changed. %1$s</string>
+    <string name="banana_pack_import_unavailable">This build of Hokkaido has no Banana Native.</string>
+    <string name="banana_pack_import_unreadable">The picked file can\'t be read.</string>
+    <string name="banana_shaders_build">Build all shaders now</string>
+    <string name="banana_shaders_build_description">Banana Native translates every shader of the game ahead of play, so new scenes don\'t show up white or with parts missing while their shaders are built. Takes a while; best on the charger.</string>
+    <string name="game_engine_description">Which engine runs this game: Hokkaido emulates the Switch 2 GPU; Banana Native runs the game\'s code natively and draws with Vulkan (its games need preparing once). Auto picks what we consider best.</string>
+    <string name="game_engine_auto">Auto</string>
+    <string name="game_engine_auto_now">Auto (%1$s)</string>
+    <string name="game_engine_emulate">Hokkaido</string>
+    <string name="game_engine_native">Banana Native</string>
+    <string name="game_engine_native_experimental">Banana Native (experimental)</string>
+    <string name="game_engine_banana_missing">Banana Native could not start</string>
+    <string name="game_engine_banana_missing_description">This game is set to run in Banana Native, but this build has no Banana Native or it could not start. Play it with Hokkaido instead?</string>
+    <string name="game_engine_play_here">Play with Hokkaido</string>
+    <string name="banana_checking">Checking %1$s…</string>
+    <string name="banana_prepare_title">Prepare %1$s?</string>
+    <string name="banana_prepare">Prepare</string>
+    <string name="banana_resume_title">Resume preparing %1$s?</string>
+    <string name="banana_resume">Resume</string>
+    <string name="banana_preparing_title">Preparing %1$s</string>
+    <string name="banana_hide">Hide</string>
+    <string name="banana_pause">Pause</string>
+    <string name="banana_try_anyway">Try anyway</string>
+    <string name="banana_ready_title">%1$s is ready</string>
+    <string name="banana_ready_description">Its pack and shaders are prepared. From now on it starts at once.</string>
+    <string name="banana_play">Play</string>
+    <string name="banana_later">Later</string>
+    <string name="banana_running_title">%1$s is still running</string>
+    <string name="banana_running_description">Banana Native runs one game at a time. Close %2$s and start %1$s? Anything %2$s has not saved is lost.</string>
+    <string name="banana_close_and_start">Close and start</string>
+    <string name="banana_another_game">Another game</string>
+    <string name="frames_ahead_auto">Auto</string>
+    <string name="frames_ahead_off">Off</string>
+    <string name="frames_ahead_on">On</string>
+    <string name="oot_anti_aliasing">Ocarina of Time anti-aliasing</string>
+    <string name="oot_anti_aliasing_description">No sharpening skips the game\'s anti-aliasing network, which is slow on phones, and shows the image without its strong sharpening.</string>
+    <string name="oot_anti_aliasing_game">Game</string>
+    <string name="oot_anti_aliasing_no_sharpening">No sharpening</string>
+    <string name="scene_memory_cap">Limit memory during scene loads</string>
+    <string name="scene_memory_cap_description">Keeps at most 256 MB of upload buffers while a scene loads and frees large ones every frame. Helps games that get closed for low memory, but slows games that stream textures. Auto: Ocarina of Time only.</string>
 
     <!-- ASTC Decoding Method Choices -->
     <string name="accelerate_astc_cpu" translatable="false">CPU</string>
@@ -1203,7 +1280,7 @@
 
     <!-- CPU Backend -->
     <string name="cpu_backend_dynarmic" translatable="false">Dynarmic (JIT)</string>
-    <string name="cpu_backend_nce" translatable="false">Native (NCE)</string>
+    <string name="cpu_backend_nce" translatable="false">NCE</string>
 
     <!-- CPU Accuracy -->
     <string name="cpu_accuracy_accurate">Accurate</string>
@@ -1310,7 +1387,7 @@
 
     <!-- Static Themes -->
     <string name="static_theme_color">Theme Color</string>
-    <string name="eden_theme">Eden</string>
+    <string name="eden_theme">Hokkaido</string>
     <string name="violet">Violet</string>
     <string name="blue">Blue</string>
     <string name="cyan">Cyan</string>

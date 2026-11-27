@@ -155,7 +155,7 @@
 
     <!-- Setup strings -->
     <string name="welcome">Velkommen!</string>
-    <string name="welcome_description">Lær å sette opp &lt;b>Eden&lt;/b> og hopp inn i emulering.</string>
+    <string name="welcome_description">Lær å sette opp &lt;b>Hokkaido&lt;/b> og hopp inn i emulering.</string>
     <string name="get_started">Kom i gang</string>
     <string name="keys">Nøkler</string>
     <string name="keys_description">Velg din &lt;b>prod.keys&lt;/b> fil ved å bruke knappen under.</string>
@@ -177,7 +177,7 @@
     <string name="home_search">Søk</string>
     <string name="home_settings">Innstillinger</string>
     <string name="empty_gamelist">Ingen filer ble funnet eller ingen spillkatalog er valgt ennå.</string>
-    <string name="select_games_folder_description">Gjør det mulig for Eden å fylle ut spillelisten.</string>
+    <string name="select_games_folder_description">Gjør det mulig for Hokkaido å fylle ut spillelisten.</string>
     <string name="add_games_warning">Hoppe over valg av spillmappe?</string>
     <string name="add_games_warning_description">Spill vises ikke i Spill-listen hvis en mappe ikke er valgt.</string>
     <string name="home_search_games">Søk i spill|</string>
@@ -205,10 +205,10 @@
     <string name="settings_description">Konfigurere emulatorinnstillinger</string>
     <string name="search_recently_played">Nylig spilt</string>
     <string name="search_recently_added">Nylig lagt til</string>
-    <string name="open_user_folder">Åpne Eden-mappen</string>
-    <string name="open_user_folder_description">Administrere Edens interne filer</string>
+    <string name="open_user_folder">Åpne Hokkaido-mappen</string>
+    <string name="open_user_folder_description">Administrere Hokkaidos interne filer</string>
     <string name="no_file_manager">Ingen filbehandler funnet</string>
-    <string name="notification_no_directory_link">Kunne ikke åpne Eden-katalogen</string>
+    <string name="notification_no_directory_link">Kunne ikke åpne Hokkaido-katalogen</string>
     <string name="notification_no_directory_link_description">Finn brukermappen manuelt med filbehandlingens sidepanel.</string>
     <string name="manage_save_data">Administrere lagringsdata</string>
     <string name="manage_save_data_description">Lagringsdata funnet. Velg et alternativ nedenfor.</string>
@@ -220,7 +220,7 @@
     <string name="firmware_installing">Installering av fastvare</string>
     <string name="firmware_installed_failure">Installasjon av fastvare mislyktes</string>
     <string name="share_log">Del feilsøkingslogger</string>
-    <string name="share_log_description">Del Edens loggfil for å feilsøke problemer</string>
+    <string name="share_log_description">Del Hokkaidos loggfil for å feilsøke problemer</string>
     <string name="share_log_missing">Ingen loggfil funnet</string>
     <string name="install_game_content">Installer spillinnhold</string>
     <string name="install_game_content_description">Installer spilloppdateringer eller DLC</string>
@@ -233,8 +233,8 @@
     <string name="install_game_content_success_install">%1$d installert</string>
     <string name="install_game_content_success_overwrite">%1$d overskrevet</string>
     <string name="custom_driver_not_supported">Egendefinert driver støttes ikke</string>
-    <string name="manage_lichii_data">Administrer eden-data</string>
-    <string name="manage_lichii_data_description">Importer/eksporter firmware, nøkler osv.</string>
+    <string name="manage_yuzu_data">Administrer eden-data</string>
+    <string name="manage_yuzu_data_description">Importer/eksporter firmware, nøkler osv.</string>
     <string name="game_folders">Spillmapper</string>
     <string name="deep_scan">Dyp skanning</string>
     <string name="add_game_folder">Legg til spillmappe</string>
@@ -289,7 +289,7 @@
     <string name="copied_to_clipboard">Kopiert til utklippstavlen</string>
     <string name="about_app_description">En Switch-emulator med åpen kildekode</string>
     <string name="contributors">Bidragsytere</string>
-    <string name="licenses_description">Prosjekter som gjør Eden for Android mulig</string>
+    <string name="licenses_description">Prosjekter som gjør Hokkaido for Android mulig</string>
     <string name="build">Bygg</string>
     <!-- General settings strings -->
     <string name="frame_limit_enable">Begrense hastigheten</string>
@@ -480,7 +480,8 @@
     <string name="verify_failure">Integritetsverifisering mislyktes!</string>
     <!-- ROM loading errors -->
     <string name="loader_error_encrypted">ROM-en din er kryptert</string>
-    <string name="loader_error_encrypted_keys_description"><![CDATA[Vennligst sørg for at prod.keys filen er installert slik at spillene kan dekrypteres.]]></string>
+    <string name="loader_error_encrypted_roms_description"><![CDATA[Følg veiledningene for å dumpe <a href=\"https://yuzu-mirror.github.io/help/quickstart/#dumping-physical-titles-game-cards\">spillkort</a> eller <a href=\"https://yuzu-mirror.github.io/help/quickstart/#dumping-digital-titles-eshop\">digitale titler</a> på nytt.]]></string>
+    <string name="loader_error_encrypted_keys_description"><![CDATA[Vennligst sørg for at <a href=\"https://yuzu-mirror.github.io/help/quickstart/#dumping-prodkeys-and-titlekeys\">prod.keys</a> filen er installert slik at spillene kan dekrypteres.]]></string>
     <string name="loader_error_video_core">Det oppstod en feil ved initialisering av videokjernen</string>
     <string name="loader_error_video_core_description">Dette skyldes vanligvis en inkompatibel GPU-driver. Installering av en tilpasset GPU-driver kan løse problemet.</string>
     <string name="loader_error_file_not_found">ROM-filen finnes ikke</string>
