@@ -73,6 +73,8 @@ class DriverFetcherFragment : Fragment() {
         DriverRepo("Whitebelyash Turnip", "whitebelyash/freedreno_turnip-CI", sort=4, false, SortMode.PublishTime),
         // Turnip builds with an A8xx package (Adreno 830/840/850: Snapdragon 8 Elite phones).
         DriverRepo("Banner's Turnip (A8xx)", "The412Banner/Banners-Turnip", sort=5, false, SortMode.PublishTime),
+        // Banana Native's recommended driver on Qualcomm GPUs (Qualcomm build 891.14).
+        DriverRepo("StevenMXZ Qualcomm 891.14 and Turnip", "StevenMXZ/Adreno-Tools-Drivers", sort=6, true, SortMode.PublishTime),
     )
 
     private val driverMap = listOf(
