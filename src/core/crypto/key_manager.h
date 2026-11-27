@@ -340,6 +340,8 @@ private:
     // master key is present but whose key area keys or titlekek are not.
     void DeriveMissingMasterKeys();
 
+    void LogMissingBaseKeys(const std::filesystem::path& keys_dir) const;
+
     void DeriveETicketRSAKey();
 
     void SetKeyWrapped(S128KeyType id, Key128 key, u64 field1 = 0, u64 field2 = 0);

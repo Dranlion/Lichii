@@ -677,6 +677,41 @@ void KeyManager::ReloadKeys() {
     LoadFromFile(keys_dir / "console.keys", false);
 
     DeriveMissingMasterKeys();
+    LogMissingBaseKeys(keys_dir);
+}
+
+// Names (never values) of the keys BaseDeriveNecessary wants and the loaded files lack, so a
+// "keys are missing" report shows which ones.
+void KeyManager::LogMissingBaseKeys(const std::filesystem::path& keys_dir) const {
+    std::vector<std::string> missing;
+    if (!HasKey(S256KeyType::Header)) {
+        missing.emplace_back("header_key");
+    }
+    for (size_t i = 0; i < CURRENT_CRYPTO_REVISION; ++i) {
+        if (!HasKey(S128KeyType::Master, i)) {
+            missing.push_back(fmt::format("master_key_{:02x}", i));
+        }
+        if (!HasKey(S128KeyType::KeyArea, i, u64(KeyAreaKeyType::Application))) {
+            missing.push_back(fmt::format("key_area_key_application_{:02x}", i));
+        }
+        if (!HasKey(S128KeyType::KeyArea, i, u64(KeyAreaKeyType::Ocean))) {
+            missing.push_back(fmt::format("key_area_key_ocean_{:02x}", i));
+        }
+        if (!HasKey(S128KeyType::KeyArea, i, u64(KeyAreaKeyType::System))) {
+            missing.push_back(fmt::format("key_area_key_system_{:02x}", i));
+        }
+        if (!HasKey(S128KeyType::Titlekek, i)) {
+            missing.push_back(fmt::format("titlekek_{:02x}", i));
+        }
+    }
+    const auto prod = keys_dir / (dev_mode ? "dev.keys" : "prod.keys");
+    if (missing.empty()) {
+        LOG_INFO(Crypto, "Keys: {} loaded, the base keys are all present", prod.filename().string());
+        return;
+    }
+    LOG_WARNING(Crypto, "Keys: {} {}, {} base keys missing: {}", prod.string(),
+                Common::FS::Exists(prod) ? "found" : "not found", missing.size(),
+                fmt::join(missing, ", "));
 }
 
 void KeyManager::ResetKeys() {
