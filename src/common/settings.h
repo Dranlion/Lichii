@@ -257,8 +257,14 @@ struct Values {
                                             Specialization::Default};
 
     // Cpu
+    // Android runs guest code natively (NCE) by default: the Switch 2 fixes for phones (PAC,
+    // GPU-cached page faults) are made and tested there, as in Hokkaido.
     SwitchableSetting<CpuBackend, true> cpu_backend{linkage,
+#if defined(__ANDROID__) && defined(HAS_NCE)
+                                                    CpuBackend::Nce,
+#else
                                                     CpuBackend::Dynarmic,
+#endif
                                                     CpuBackend::Dynarmic,
 #ifdef HAS_HYPERVISOR
                                                     CpuBackend::Hypervisor,
