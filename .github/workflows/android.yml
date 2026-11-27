@@ -47,6 +47,8 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
+          # Gradle's downloads stay between runs: Maven Central answers a burst of them with 429.
+          cache: gradle
 
       - name: Install NDK and CMake
         run: |
